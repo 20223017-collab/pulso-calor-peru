@@ -7,7 +7,7 @@
   <meta name="description" content="Mapa 3D con la anomalía de calor en vivo de ciudades del Perú y distritos de Lima.">
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>
-  <meta name="theme-color" content="#0e1116">
+  <meta name="theme-color" content="#050914">
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,16 +15,24 @@
   <a class="skip" href="#ranking">Ir al ranking</a>
   <noscript><p style="padding:16px">Esta aplicación necesita JavaScript para mostrar el mapa.</p></noscript>
   <div id="map" role="application" aria-label="Mapa 3D de anomalía de calor en el Perú"></div>
+  <div id="vignette" aria-hidden="true"></div>
 
-  <header id="topbar">
-    <h1>Pulso de Calor <span>Perú</span></h1>
-    <p id="subtitle">Cargando datos…</p>
+  <header id="brand">
+    <h1>Pulso de<br>Calor <em>Perú</em></h1>
   </header>
 
-  <div id="banner" role="status" hidden></div>
-  <div id="loading" role="status">Cargando mapa y datos…</div>
+  <div id="topright">
+    <div id="status" class="pill" role="status"><i id="status-dot"></i><span id="status-text">Cargando…</span></div>
+    <div class="pill seg" role="group" aria-label="Color de las columnas">
+      <button id="mode-anomaly" aria-pressed="true">Anomalía</button>
+      <button id="mode-risk" aria-pressed="false">Riesgo</button>
+    </div>
+  </div>
 
-  <section id="timebar" hidden aria-label="Repetición de los últimos 30 días">
+  <div id="banner" role="status" hidden></div>
+  <div id="loading" role="status"><span>Cargando mapa y datos…</span></div>
+
+  <section id="timebar" class="pill" hidden aria-label="Repetición de los últimos 30 días">
     <button id="play" aria-label="Reproducir">▶</button>
     <div class="tl">
       <span id="frame-label" aria-live="polite">Ahora (en vivo)</span>
@@ -32,19 +40,29 @@
     </div>
   </section>
 
-  <aside id="panel" aria-label="Panel de ranking y leyenda">
-    <button id="panel-toggle" aria-expanded="true" aria-controls="panel-body">Panel</button>
-    <div id="panel-body">
-      <div class="seg" role="group" aria-label="Color de las columnas">
-        <button id="mode-anomaly" aria-pressed="true">Anomalía</button>
-        <button id="mode-risk" aria-pressed="false">Riesgo por calor</button>
+  <div id="dock">
+    <button id="panel-toggle" aria-expanded="true" aria-controls="hud-left hud-right">Detalles</button>
+
+    <section id="hud-left" aria-label="Resumen nacional y ranking">
+      <div id="big"><span id="big-num">—</span><small>°C</small></div>
+      <p id="big-cap">Anomalía media · ciudades</p>
+      <p id="big-sub"></p>
+      <div id="spark-wrap">
+        <svg id="spark" viewBox="0 0 300 64" preserveAspectRatio="none" role="img" aria-label="Tendencia de la anomalía media de los últimos 30 días"></svg>
+        <div class="spark-lbl"><span>hace 30 d</span><span>ahora</span></div>
       </div>
+      <div id="rank-wrap">
+        <h2>Las 10 zonas más anómalas</h2>
+        <ol id="ranking"></ol>
+      </div>
+    </section>
+
+    <section id="hud-right" aria-label="Estadísticas y leyenda">
+      <dl id="stats"></dl>
       <div id="legend"></div>
-      <h2>Las 10 zonas más anómalas</h2>
-      <ol id="ranking"></ol>
-      <p class="note">Altura = anomalía (°C sobre lo normal para esta fecha y hora). Datos: Open-Meteo / ERA5.</p>
-    </div>
-  </aside>
+      <p class="note">Altura = anomalía: °C sobre lo normal para esta fecha y hora. Datos: Open-Meteo / ERA5.</p>
+    </section>
+  </div>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
   <script src="https://unpkg.com/deck.gl@9.0.38/dist.min.js"></script>

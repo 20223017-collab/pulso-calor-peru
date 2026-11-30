@@ -11,7 +11,8 @@ Mapa 3D interactivo con datos públicos en vivo que muestra **qué tan caliente 
 ## Qué incluye
 
 - **43 puntos**: 27 ciudades del Perú y 16 distritos de Lima (coordenadas en [`pipeline/points.py`](pipeline/points.py), contrastadas con la API de geocodificación de Open-Meteo con `pipeline/check_coords.py`).
-- **Columnas 3D** (deck.gl sobre MapLibre, mapa base oscuro libre de CARTO) con tooltip por punto.
+- **Columnas 3D** (deck.gl sobre MapLibre, mapa base libre de CARTO reteñido en azul marino) con halo pulsante, etiquetas y tooltip tipo cristal por punto.
+- **HUD** con la anomalía media nacional, tendencia de 30 días (sparkline), estadísticas y leyenda.
 - **Ranking** de las 10 zonas más anómalas (clic para volar al punto).
 - **Repetición de 30 días** con deslizador y botón de reproducir.
 - Interfaz en español, tema oscuro, responsive, colores aptos para daltonismo.
@@ -86,7 +87,7 @@ pytest -q pipeline              # pruebas
 cd web && python -m http.server 8000   # abrir http://localhost:8000
 ```
 
-Parámetro útil: `?frame=10` abre el mapa en un día concreto del historial (0 = hace 30 días).
+Parámetros útiles: `?frame=10` abre el mapa en un día concreto del historial (0 = hace 30 días); `?nopulse` desactiva la animación de los halos.
 
 ## Publicar en GitHub Pages
 
@@ -111,6 +112,7 @@ Frontend: estados de carga y de error (con botón *Reintentar*), aviso de dato d
 - **Ranking por anomalía descendente** (las más calientes), no por valor absoluto.
 - **Hora local de Lima** (UTC−5, todo el Perú) tomada de la respuesta de la API, no del reloj de la máquina.
 - **Capas FIRMS/USGS omitidas**: alcance opcional, se priorizó la calidad del núcleo.
+- **Estilo visual** inspirado en el shot de Dribbble «Global Optical Backbone» (fondo azul marino, HUD sin cajas, brillo): interfaz en azul frío y datos en naranja cálido para que el calor destaque. No usa globo 3D: MapLibre 4 no lo soporta y el foco es Perú.
 - **Sin GIF**: la captura se generó con un navegador headless; la repetición se puede ver en vivo con el deslizador.
 
 ## Licencia y créditos
