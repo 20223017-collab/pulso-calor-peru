@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulso de Calor Perú</title>
+  <meta name="description" content="Mapa 3D con la anomalía de calor en vivo de ciudades del Perú y distritos de Lima.">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin>
+  <meta name="theme-color" content="#0e1116">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#ranking">Ir al ranking</a>
+  <noscript><p style="padding:16px">Esta aplicación necesita JavaScript para mostrar el mapa.</p></noscript>
+  <div id="map" role="application" aria-label="Mapa 3D de anomalía de calor en el Perú"></div>
+
+  <header id="topbar">
+    <h1>Pulso de Calor <span>Perú</span></h1>
+    <p id="subtitle">Cargando datos…</p>
+  </header>
+
+  <div id="banner" role="status" hidden></div>
+  <div id="loading" role="status">Cargando mapa y datos…</div>
+
+  <section id="timebar" hidden aria-label="Repetición de los últimos 30 días">
+    <button id="play" aria-label="Reproducir">▶</button>
+    <div class="tl">
+      <span id="frame-label" aria-live="polite">Ahora (en vivo)</span>
+      <input id="slider" type="range" min="0" max="30" step="1" value="30" aria-label="Día a mostrar (últimos 30 días hasta ahora)">
+    </div>
+  </section>
+
+  <aside id="panel" aria-label="Panel de ranking y leyenda">
+    <button id="panel-toggle" aria-expanded="true" aria-controls="panel-body">Panel</button>
+    <div id="panel-body">
+      <div class="seg" role="group" aria-label="Color de las columnas">
+        <button id="mode-anomaly" aria-pressed="true">Anomalía</button>
+        <button id="mode-risk" aria-pressed="false">Riesgo por calor</button>
+      </div>
+      <div id="legend"></div>
+      <h2>Las 10 zonas más anómalas</h2>
+      <ol id="ranking"></ol>
+      <p class="note">Altura = anomalía (°C sobre lo normal para esta fecha y hora). Datos: Open-Meteo / ERA5.</p>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/deck.gl@9.0.38/dist.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

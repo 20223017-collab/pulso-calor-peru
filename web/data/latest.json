@@ -1,0 +1,2894 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-11-30T03:28:01+00:00",
+ "observed_at_local": "2026-11-29T22:15",
+ "stale": false,
+ "climatology": {
+  "years": "últimos 10 años completos",
+  "window_days": "±3",
+  "source": "Open-Meteo Archive (ERA5)"
+ },
+ "points": [
+  {
+   "id": "lima",
+   "name": "Lima",
+   "kind": "city",
+   "lat": -12.0464,
+   "lon": -77.0428,
+   "temp": 24.9,
+   "apparent": 27.8,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 139.0,
+   "clim_mean": 18.51,
+   "anomaly": 6.4,
+   "risk_index": 23.7,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.7,
+     "tmin": 24.2,
+     "uv_max": 8.05,
+     "apparent_max": 31.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.6,
+     "tmin": 24.0,
+     "uv_max": 7.6,
+     "apparent_max": 31.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 8.1,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.0,
+     "tmin": 24.6,
+     "uv_max": 7.95,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.0,
+     "tmin": 24.5,
+     "uv_max": 7.85,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.6,
+     "tmin": 24.6,
+     "uv_max": 8.9,
+     "apparent_max": 31.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.9,
+     "tmin": 24.6,
+     "uv_max": 7.95,
+     "apparent_max": 32.2
+    }
+   ]
+  },
+  {
+   "id": "arequipa",
+   "name": "Arequipa",
+   "kind": "city",
+   "lat": -16.409,
+   "lon": -71.5375,
+   "temp": 17.2,
+   "apparent": 17.2,
+   "humidity": 63,
+   "uv": 0.0,
+   "elevation": 2322.0,
+   "clim_mean": 13.7,
+   "anomaly": 3.5,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 24.4,
+     "tmin": 13.9,
+     "uv_max": 10.85,
+     "apparent_max": 24.5
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 25.2,
+     "tmin": 14.7,
+     "uv_max": 10.75,
+     "apparent_max": 25.1
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 23.6,
+     "tmin": 14.5,
+     "uv_max": 10.7,
+     "apparent_max": 22.8
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 24.2,
+     "tmin": 12.7,
+     "uv_max": 10.9,
+     "apparent_max": 22.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 24.8,
+     "tmin": 11.9,
+     "uv_max": 10.5,
+     "apparent_max": 23.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 25.6,
+     "tmin": 11.7,
+     "uv_max": 10.55,
+     "apparent_max": 24.0
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 24.1,
+     "tmin": 10.8,
+     "uv_max": 10.75,
+     "apparent_max": 22.7
+    }
+   ]
+  },
+  {
+   "id": "trujillo",
+   "name": "Trujillo",
+   "kind": "city",
+   "lat": -8.1116,
+   "lon": -79.0288,
+   "temp": 26.5,
+   "apparent": 29.7,
+   "humidity": 74,
+   "uv": 0.0,
+   "elevation": 38.0,
+   "clim_mean": 19.17,
+   "anomaly": 7.3,
+   "risk_index": 30.4,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.7,
+     "tmin": 25.7,
+     "uv_max": 9.4,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.6,
+     "tmin": 25.3,
+     "uv_max": 8.2,
+     "apparent_max": 32.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.2,
+     "tmin": 25.6,
+     "uv_max": 9.25,
+     "apparent_max": 31.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.8,
+     "tmin": 25.5,
+     "uv_max": 8.35,
+     "apparent_max": 33.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.0,
+     "tmin": 25.4,
+     "uv_max": 8.25,
+     "apparent_max": 33.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.5,
+     "tmin": 25.4,
+     "uv_max": 7.25,
+     "apparent_max": 34.0
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.5,
+     "tmin": 25.5,
+     "uv_max": 9.25,
+     "apparent_max": 33.6
+    }
+   ]
+  },
+  {
+   "id": "chiclayo",
+   "name": "Chiclayo",
+   "kind": "city",
+   "lat": -6.7714,
+   "lon": -79.8409,
+   "temp": 26.6,
+   "apparent": 31.0,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 34.0,
+   "clim_mean": 19.56,
+   "anomaly": 7.0,
+   "risk_index": 38.6,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 31.2,
+     "tmin": 25.6,
+     "uv_max": 9.45,
+     "apparent_max": 35.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 30.8,
+     "tmin": 25.3,
+     "uv_max": 6.65,
+     "apparent_max": 34.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 30.2,
+     "tmin": 25.5,
+     "uv_max": 5.6,
+     "apparent_max": 34.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 31.4,
+     "tmin": 25.5,
+     "uv_max": 7.6,
+     "apparent_max": 36.5
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 32.2,
+     "tmin": 24.7,
+     "uv_max": 9.1,
+     "apparent_max": 37.0
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 32.8,
+     "tmin": 24.6,
+     "uv_max": 8.8,
+     "apparent_max": 37.5
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 32.5,
+     "tmin": 25.4,
+     "uv_max": 8.95,
+     "apparent_max": 36.1
+    }
+   ]
+  },
+  {
+   "id": "piura",
+   "name": "Piura",
+   "kind": "city",
+   "lat": -5.1945,
+   "lon": -80.6328,
+   "temp": 25.5,
+   "apparent": 30.6,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 34.0,
+   "clim_mean": 21.62,
+   "anomaly": 3.9,
+   "risk_index": 38.2,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 31.4,
+     "tmin": 25.4,
+     "uv_max": 9.35,
+     "apparent_max": 36.4
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 31.9,
+     "tmin": 24.7,
+     "uv_max": 7.75,
+     "apparent_max": 39.0
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 31.3,
+     "tmin": 24.8,
+     "uv_max": 9.15,
+     "apparent_max": 36.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 32.1,
+     "tmin": 24.8,
+     "uv_max": 8.95,
+     "apparent_max": 39.0
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 32.5,
+     "tmin": 24.8,
+     "uv_max": 8.75,
+     "apparent_max": 38.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 32.0,
+     "tmin": 23.6,
+     "uv_max": 9.15,
+     "apparent_max": 38.8
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 31.0,
+     "tmin": 23.4,
+     "uv_max": 6.55,
+     "apparent_max": 36.2
+    }
+   ]
+  },
+  {
+   "id": "iquitos",
+   "name": "Iquitos",
+   "kind": "city",
+   "lat": -3.7491,
+   "lon": -73.2538,
+   "temp": 26.5,
+   "apparent": 33.0,
+   "humidity": 95,
+   "uv": 0.0,
+   "elevation": 94.0,
+   "clim_mean": 25.66,
+   "anomaly": 0.8,
+   "risk_index": 48.0,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 32.7,
+     "tmin": 24.7,
+     "uv_max": 8.35,
+     "apparent_max": 39.2
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 30.1,
+     "tmin": 24.4,
+     "uv_max": 8.95,
+     "apparent_max": 36.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.6,
+     "tmin": 24.9,
+     "uv_max": 8.75,
+     "apparent_max": 34.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.7,
+     "tmin": 24.6,
+     "uv_max": 3.5,
+     "apparent_max": 35.0
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 30.5,
+     "tmin": 25.3,
+     "uv_max": 8.5,
+     "apparent_max": 35.9
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.8,
+     "tmin": 24.1,
+     "uv_max": 8.15,
+     "apparent_max": 33.7
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.4,
+     "tmin": 23.9,
+     "uv_max": 5.2,
+     "apparent_max": 34.9
+    }
+   ]
+  },
+  {
+   "id": "pucallpa",
+   "name": "Pucallpa",
+   "kind": "city",
+   "lat": -8.3791,
+   "lon": -74.5539,
+   "temp": 26.4,
+   "apparent": 33.0,
+   "humidity": 97,
+   "uv": 0.0,
+   "elevation": 157.0,
+   "clim_mean": 25.43,
+   "anomaly": 1.0,
+   "risk_index": 48.0,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 31.7,
+     "tmin": 24.2,
+     "uv_max": 6.9,
+     "apparent_max": 39.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 30.3,
+     "tmin": 24.3,
+     "uv_max": 7.6,
+     "apparent_max": 37.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 31.4,
+     "tmin": 24.6,
+     "uv_max": 5.45,
+     "apparent_max": 38.3
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.3,
+     "tmin": 23.9,
+     "uv_max": 7.6,
+     "apparent_max": 33.3
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.4,
+     "tmin": 23.8,
+     "uv_max": 6.15,
+     "apparent_max": 33.5
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 26.9,
+     "tmin": 23.4,
+     "uv_max": 4.45,
+     "apparent_max": 32.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 31.7,
+     "tmin": 23.9,
+     "uv_max": 3.8,
+     "apparent_max": 36.1
+    }
+   ]
+  },
+  {
+   "id": "cusco",
+   "name": "Cusco",
+   "kind": "city",
+   "lat": -13.532,
+   "lon": -71.9675,
+   "temp": 11.6,
+   "apparent": 11.6,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 3338.0,
+   "clim_mean": 10.67,
+   "anomaly": 0.9,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 20.4,
+     "tmin": 9.6,
+     "uv_max": 10.95,
+     "apparent_max": 20.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 19.8,
+     "tmin": 8.5,
+     "uv_max": 8.2,
+     "apparent_max": 20.1
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 18.9,
+     "tmin": 9.3,
+     "uv_max": 8.95,
+     "apparent_max": 20.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 19.4,
+     "tmin": 9.3,
+     "uv_max": 9.4,
+     "apparent_max": 20.7
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 19.4,
+     "tmin": 9.2,
+     "uv_max": 7.75,
+     "apparent_max": 20.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 18.4,
+     "tmin": 9.7,
+     "uv_max": 4.55,
+     "apparent_max": 15.4
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 19.7,
+     "tmin": 9.5,
+     "uv_max": 10.15,
+     "apparent_max": 22.2
+    }
+   ]
+  },
+  {
+   "id": "puno",
+   "name": "Puno",
+   "kind": "city",
+   "lat": -15.8402,
+   "lon": -70.0219,
+   "temp": 9.1,
+   "apparent": 7.5,
+   "humidity": 87,
+   "uv": 0.0,
+   "elevation": 3819.0,
+   "clim_mean": 8.2,
+   "anomaly": 0.9,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 18.3,
+     "tmin": 5.9,
+     "uv_max": 11.15,
+     "apparent_max": 18.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 17.3,
+     "tmin": 6.9,
+     "uv_max": 10.9,
+     "apparent_max": 18.4
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 16.5,
+     "tmin": 5.7,
+     "uv_max": 8.1,
+     "apparent_max": 16.6
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 16.6,
+     "tmin": 6.9,
+     "uv_max": 10.8,
+     "apparent_max": 16.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 14.3,
+     "tmin": 7.7,
+     "uv_max": 6.15,
+     "apparent_max": 11.7
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 17.6,
+     "tmin": 6.3,
+     "uv_max": 9.35,
+     "apparent_max": 18.0
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 18.1,
+     "tmin": 4.6,
+     "uv_max": 11.25,
+     "apparent_max": 17.1
+    }
+   ]
+  },
+  {
+   "id": "huancayo",
+   "name": "Huancayo",
+   "kind": "city",
+   "lat": -12.0651,
+   "lon": -75.2049,
+   "temp": 10.9,
+   "apparent": 10.8,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 3263.0,
+   "clim_mean": 10.78,
+   "anomaly": 0.1,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 19.7,
+     "tmin": 7.9,
+     "uv_max": 8.4,
+     "apparent_max": 20.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 18.1,
+     "tmin": 8.4,
+     "uv_max": 9.6,
+     "apparent_max": 17.5
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 19.4,
+     "tmin": 9.5,
+     "uv_max": 10.6,
+     "apparent_max": 18.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 19.4,
+     "tmin": 7.7,
+     "uv_max": 8.65,
+     "apparent_max": 19.3
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 22.6,
+     "tmin": 7.4,
+     "uv_max": 9.15,
+     "apparent_max": 21.9
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 20.9,
+     "tmin": 8.3,
+     "uv_max": 7.15,
+     "apparent_max": 20.0
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 18.6,
+     "tmin": 9.6,
+     "uv_max": 9.4,
+     "apparent_max": 17.6
+    }
+   ]
+  },
+  {
+   "id": "tacna",
+   "name": "Tacna",
+   "kind": "city",
+   "lat": -18.0066,
+   "lon": -70.2463,
+   "temp": 19.9,
+   "apparent": 21.9,
+   "humidity": 89,
+   "uv": 0.0,
+   "elevation": 585.0,
+   "clim_mean": 15.73,
+   "anomaly": 4.2,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.0,
+     "tmin": 19.2,
+     "uv_max": 10.4,
+     "apparent_max": 30.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 25.7,
+     "tmin": 19.3,
+     "uv_max": 10.5,
+     "apparent_max": 27.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 26.3,
+     "tmin": 19.1,
+     "uv_max": 10.5,
+     "apparent_max": 28.6
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.0,
+     "tmin": 18.7,
+     "uv_max": 9.05,
+     "apparent_max": 30.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 27.2,
+     "tmin": 18.4,
+     "uv_max": 10.4,
+     "apparent_max": 29.6
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 26.9,
+     "tmin": 18.1,
+     "uv_max": 10.2,
+     "apparent_max": 29.4
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.1,
+     "tmin": 18.5,
+     "uv_max": 10.5,
+     "apparent_max": 29.2
+    }
+   ]
+  },
+  {
+   "id": "ica",
+   "name": "Ica",
+   "kind": "city",
+   "lat": -14.0678,
+   "lon": -75.7286,
+   "temp": 23.0,
+   "apparent": 25.6,
+   "humidity": 81,
+   "uv": 0.0,
+   "elevation": 408.0,
+   "clim_mean": 19.87,
+   "anomaly": 3.1,
+   "risk_index": 13.3,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 34.6,
+     "tmin": 22.8,
+     "uv_max": 10.15,
+     "apparent_max": 37.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 33.4,
+     "tmin": 21.7,
+     "uv_max": 9.5,
+     "apparent_max": 35.3
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 33.9,
+     "tmin": 23.1,
+     "uv_max": 10.1,
+     "apparent_max": 36.0
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 33.3,
+     "tmin": 19.5,
+     "uv_max": 8.05,
+     "apparent_max": 35.7
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 33.2,
+     "tmin": 20.1,
+     "uv_max": 10.15,
+     "apparent_max": 34.7
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 33.3,
+     "tmin": 19.9,
+     "uv_max": 10.15,
+     "apparent_max": 35.1
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 34.1,
+     "tmin": 20.0,
+     "uv_max": 9.95,
+     "apparent_max": 37.0
+    }
+   ]
+  },
+  {
+   "id": "tarapoto",
+   "name": "Tarapoto",
+   "kind": "city",
+   "lat": -6.489,
+   "lon": -76.373,
+   "temp": 24.8,
+   "apparent": 30.2,
+   "humidity": 92,
+   "uv": 0.0,
+   "elevation": 293.0,
+   "clim_mean": 23.56,
+   "anomaly": 1.2,
+   "risk_index": 36.2,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 31.6,
+     "tmin": 23.2,
+     "uv_max": 9.35,
+     "apparent_max": 37.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 30.0,
+     "tmin": 23.2,
+     "uv_max": 4.45,
+     "apparent_max": 35.0
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 31.7,
+     "tmin": 22.8,
+     "uv_max": 9.05,
+     "apparent_max": 37.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 29.7,
+     "tmin": 23.6,
+     "uv_max": 6.75,
+     "apparent_max": 34.3
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.7,
+     "tmin": 23.2,
+     "uv_max": 6.65,
+     "apparent_max": 34.2
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.7,
+     "tmin": 23.1,
+     "uv_max": 4.95,
+     "apparent_max": 33.0
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.3,
+     "tmin": 22.6,
+     "uv_max": 1.6,
+     "apparent_max": 34.2
+    }
+   ]
+  },
+  {
+   "id": "cajamarca",
+   "name": "Cajamarca",
+   "kind": "city",
+   "lat": -7.1638,
+   "lon": -78.5003,
+   "temp": 13.8,
+   "apparent": 14.8,
+   "humidity": 96,
+   "uv": 0.0,
+   "elevation": 2685.0,
+   "clim_mean": 11.9,
+   "anomaly": 1.9,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 23.7,
+     "tmin": 9.7,
+     "uv_max": 9.3,
+     "apparent_max": 25.6
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 19.6,
+     "tmin": 10.8,
+     "uv_max": 6.45,
+     "apparent_max": 20.7
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 20.8,
+     "tmin": 12.8,
+     "uv_max": 8.15,
+     "apparent_max": 21.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 21.6,
+     "tmin": 10.6,
+     "uv_max": 8.5,
+     "apparent_max": 21.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 21.8,
+     "tmin": 6.6,
+     "uv_max": 6.0,
+     "apparent_max": 22.9
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 21.0,
+     "tmin": 8.0,
+     "uv_max": 10.1,
+     "apparent_max": 21.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 21.6,
+     "tmin": 11.5,
+     "uv_max": 3.85,
+     "apparent_max": 20.1
+    }
+   ]
+  },
+  {
+   "id": "ayacucho",
+   "name": "Ayacucho",
+   "kind": "city",
+   "lat": -13.1588,
+   "lon": -74.2239,
+   "temp": 17.9,
+   "apparent": 17.2,
+   "humidity": 53,
+   "uv": 0.0,
+   "elevation": 2745.0,
+   "clim_mean": 15.42,
+   "anomaly": 2.5,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 25.7,
+     "tmin": 12.8,
+     "uv_max": 10.55,
+     "apparent_max": 27.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 25.2,
+     "tmin": 12.8,
+     "uv_max": 10.8,
+     "apparent_max": 24.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 24.2,
+     "tmin": 12.8,
+     "uv_max": 10.75,
+     "apparent_max": 24.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 21.7,
+     "tmin": 13.1,
+     "uv_max": 10.25,
+     "apparent_max": 20.5
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 25.7,
+     "tmin": 9.4,
+     "uv_max": 9.25,
+     "apparent_max": 25.4
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 24.9,
+     "tmin": 11.7,
+     "uv_max": 10.25,
+     "apparent_max": 24.7
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 23.3,
+     "tmin": 13.0,
+     "uv_max": 10.4,
+     "apparent_max": 24.0
+    }
+   ]
+  },
+  {
+   "id": "huaraz",
+   "name": "Huaraz",
+   "kind": "city",
+   "lat": -9.5278,
+   "lon": -77.5278,
+   "temp": 13.0,
+   "apparent": 13.2,
+   "humidity": 91,
+   "uv": 0.0,
+   "elevation": 3055.0,
+   "clim_mean": 11.39,
+   "anomaly": 1.6,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 24.0,
+     "tmin": 10.5,
+     "uv_max": 9.7,
+     "apparent_max": 25.6
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 21.5,
+     "tmin": 12.3,
+     "uv_max": 8.35,
+     "apparent_max": 22.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 22.9,
+     "tmin": 11.9,
+     "uv_max": 5.0,
+     "apparent_max": 25.3
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 22.2,
+     "tmin": 9.6,
+     "uv_max": 10.2,
+     "apparent_max": 22.4
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 23.9,
+     "tmin": 8.9,
+     "uv_max": 7.85,
+     "apparent_max": 24.7
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 22.6,
+     "tmin": 9.6,
+     "uv_max": 7.6,
+     "apparent_max": 23.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 22.0,
+     "tmin": 7.5,
+     "uv_max": 4.5,
+     "apparent_max": 21.2
+    }
+   ]
+  },
+  {
+   "id": "tumbes",
+   "name": "Tumbes",
+   "kind": "city",
+   "lat": -3.5669,
+   "lon": -80.4515,
+   "temp": 25.3,
+   "apparent": 30.5,
+   "humidity": 98,
+   "uv": 0.0,
+   "elevation": 26.0,
+   "clim_mean": 22.57,
+   "anomaly": 2.7,
+   "risk_index": 37.7,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 30.1,
+     "tmin": 25.2,
+     "uv_max": 9.05,
+     "apparent_max": 36.3
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 29.6,
+     "tmin": 25.1,
+     "uv_max": 2.85,
+     "apparent_max": 35.1
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 30.4,
+     "tmin": 24.7,
+     "uv_max": 8.45,
+     "apparent_max": 36.6
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 29.4,
+     "tmin": 23.7,
+     "uv_max": 9.05,
+     "apparent_max": 35.7
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.6,
+     "tmin": 23.9,
+     "uv_max": 8.75,
+     "apparent_max": 36.5
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.0,
+     "tmin": 24.1,
+     "uv_max": 8.45,
+     "apparent_max": 34.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.3,
+     "tmin": 23.5,
+     "uv_max": 3.1,
+     "apparent_max": 34.3
+    }
+   ]
+  },
+  {
+   "id": "puerto-maldonado",
+   "name": "Puerto Maldonado",
+   "kind": "city",
+   "lat": -12.5933,
+   "lon": -69.1891,
+   "temp": 24.9,
+   "apparent": 30.7,
+   "humidity": 99,
+   "uv": 0.0,
+   "elevation": 202.0,
+   "clim_mean": 24.72,
+   "anomaly": 0.2,
+   "risk_index": 38.7,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 33.5,
+     "tmin": 24.6,
+     "uv_max": 9.55,
+     "apparent_max": 41.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 29.1,
+     "tmin": 24.0,
+     "uv_max": 8.95,
+     "apparent_max": 33.8
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 29.1,
+     "tmin": 23.5,
+     "uv_max": 8.65,
+     "apparent_max": 33.9
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.4,
+     "tmin": 22.9,
+     "uv_max": 7.95,
+     "apparent_max": 34.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 30.4,
+     "tmin": 23.2,
+     "uv_max": 2.45,
+     "apparent_max": 34.4
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 25.8,
+     "tmin": 23.3,
+     "uv_max": 7.05,
+     "apparent_max": 32.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.1,
+     "tmin": 23.0,
+     "uv_max": 7.6,
+     "apparent_max": 34.1
+    }
+   ]
+  },
+  {
+   "id": "chimbote",
+   "name": "Chimbote",
+   "kind": "city",
+   "lat": -9.0745,
+   "lon": -78.5936,
+   "temp": 26.1,
+   "apparent": 30.1,
+   "humidity": 83,
+   "uv": 0.0,
+   "elevation": 8.0,
+   "clim_mean": 18.71,
+   "anomaly": 7.4,
+   "risk_index": 34.1,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 31.7,
+     "tmin": 25.0,
+     "uv_max": 9.5,
+     "apparent_max": 36.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 31.1,
+     "tmin": 25.4,
+     "uv_max": 6.6,
+     "apparent_max": 34.8
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 31.9,
+     "tmin": 25.5,
+     "uv_max": 9.25,
+     "apparent_max": 35.8
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 31.6,
+     "tmin": 25.0,
+     "uv_max": 7.95,
+     "apparent_max": 36.4
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 32.1,
+     "tmin": 24.9,
+     "uv_max": 9.35,
+     "apparent_max": 36.6
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 31.7,
+     "tmin": 24.6,
+     "uv_max": 8.05,
+     "apparent_max": 36.5
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 32.1,
+     "tmin": 24.5,
+     "uv_max": 9.25,
+     "apparent_max": 36.1
+    }
+   ]
+  },
+  {
+   "id": "huanuco",
+   "name": "Huánuco",
+   "kind": "city",
+   "lat": -9.9306,
+   "lon": -76.2422,
+   "temp": 18.2,
+   "apparent": 20.2,
+   "humidity": 91,
+   "uv": 0.0,
+   "elevation": 1903.0,
+   "clim_mean": 18.21,
+   "anomaly": -0.0,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 25.7,
+     "tmin": 16.8,
+     "uv_max": 10.45,
+     "apparent_max": 27.6
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 25.8,
+     "tmin": 16.0,
+     "uv_max": 10.0,
+     "apparent_max": 30.1
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 25.9,
+     "tmin": 16.6,
+     "uv_max": 9.5,
+     "apparent_max": 28.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 27.8,
+     "tmin": 17.3,
+     "uv_max": 9.5,
+     "apparent_max": 30.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 27.9,
+     "tmin": 16.9,
+     "uv_max": 10.1,
+     "apparent_max": 29.4
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 24.6,
+     "tmin": 16.7,
+     "uv_max": 6.8,
+     "apparent_max": 25.8
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 25.8,
+     "tmin": 17.6,
+     "uv_max": 9.45,
+     "apparent_max": 26.5
+    }
+   ]
+  },
+  {
+   "id": "moquegua",
+   "name": "Moquegua",
+   "kind": "city",
+   "lat": -17.1934,
+   "lon": -70.9357,
+   "temp": 18.2,
+   "apparent": 20.2,
+   "humidity": 93,
+   "uv": 0.0,
+   "elevation": 1406.0,
+   "clim_mean": 17.36,
+   "anomaly": 0.8,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.4,
+     "tmin": 17.6,
+     "uv_max": 10.75,
+     "apparent_max": 29.3
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.8,
+     "tmin": 17.0,
+     "uv_max": 10.3,
+     "apparent_max": 29.3
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 26.7,
+     "tmin": 16.8,
+     "uv_max": 10.75,
+     "apparent_max": 28.8
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.7,
+     "tmin": 16.5,
+     "uv_max": 10.15,
+     "apparent_max": 28.6
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.8,
+     "tmin": 17.8,
+     "uv_max": 10.05,
+     "apparent_max": 29.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.5,
+     "tmin": 17.8,
+     "uv_max": 10.65,
+     "apparent_max": 29.6
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.4,
+     "tmin": 17.1,
+     "uv_max": 10.75,
+     "apparent_max": 28.4
+    }
+   ]
+  },
+  {
+   "id": "juliaca",
+   "name": "Juliaca",
+   "kind": "city",
+   "lat": -15.4997,
+   "lon": -70.1333,
+   "temp": 8.3,
+   "apparent": 6.6,
+   "humidity": 90,
+   "uv": 0.0,
+   "elevation": 3828.0,
+   "clim_mean": 7.83,
+   "anomaly": 0.5,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 19.9,
+     "tmin": 5.1,
+     "uv_max": 11.2,
+     "apparent_max": 19.9
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 17.8,
+     "tmin": 5.4,
+     "uv_max": 8.6,
+     "apparent_max": 19.5
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 16.9,
+     "tmin": 5.3,
+     "uv_max": 8.45,
+     "apparent_max": 17.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 17.1,
+     "tmin": 5.3,
+     "uv_max": 9.35,
+     "apparent_max": 17.2
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 17.5,
+     "tmin": 7.3,
+     "uv_max": 6.6,
+     "apparent_max": 17.2
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 17.7,
+     "tmin": 4.9,
+     "uv_max": 11.15,
+     "apparent_max": 19.1
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 19.1,
+     "tmin": 4.3,
+     "uv_max": 11.25,
+     "apparent_max": 18.7
+    }
+   ]
+  },
+  {
+   "id": "abancay",
+   "name": "Abancay",
+   "kind": "city",
+   "lat": -13.6339,
+   "lon": -72.8814,
+   "temp": 15.6,
+   "apparent": 16.3,
+   "humidity": 90,
+   "uv": 0.0,
+   "elevation": 2420.0,
+   "clim_mean": 15.59,
+   "anomaly": 0.0,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 26.0,
+     "tmin": 12.5,
+     "uv_max": 10.45,
+     "apparent_max": 28.4
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 24.9,
+     "tmin": 13.8,
+     "uv_max": 8.05,
+     "apparent_max": 27.8
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 24.5,
+     "tmin": 14.7,
+     "uv_max": 8.95,
+     "apparent_max": 25.9
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 24.6,
+     "tmin": 15.0,
+     "uv_max": 9.9,
+     "apparent_max": 26.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 26.4,
+     "tmin": 13.9,
+     "uv_max": 7.05,
+     "apparent_max": 28.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 25.4,
+     "tmin": 14.0,
+     "uv_max": 10.7,
+     "apparent_max": 27.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 25.7,
+     "tmin": 14.6,
+     "uv_max": 10.8,
+     "apparent_max": 28.3
+    }
+   ]
+  },
+  {
+   "id": "moyobamba",
+   "name": "Moyobamba",
+   "kind": "city",
+   "lat": -6.0342,
+   "lon": -76.9714,
+   "temp": 21.7,
+   "apparent": 25.8,
+   "humidity": 99,
+   "uv": 0.0,
+   "elevation": 877.0,
+   "clim_mean": 20.11,
+   "anomaly": 1.6,
+   "risk_index": 14.8,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.3,
+     "tmin": 19.9,
+     "uv_max": 9.4,
+     "apparent_max": 32.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.8,
+     "tmin": 20.1,
+     "uv_max": 5.45,
+     "apparent_max": 31.0
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 29.1,
+     "tmin": 20.4,
+     "uv_max": 6.9,
+     "apparent_max": 33.5
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 26.5,
+     "tmin": 20.6,
+     "uv_max": 8.55,
+     "apparent_max": 30.5
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 25.3,
+     "tmin": 19.7,
+     "uv_max": 8.6,
+     "apparent_max": 27.8
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 24.1,
+     "tmin": 19.1,
+     "uv_max": 8.7,
+     "apparent_max": 27.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.9,
+     "tmin": 19.7,
+     "uv_max": 2.65,
+     "apparent_max": 29.8
+    }
+   ]
+  },
+  {
+   "id": "chachapoyas",
+   "name": "Chachapoyas",
+   "kind": "city",
+   "lat": -6.2317,
+   "lon": -77.869,
+   "temp": 15.2,
+   "apparent": 16.4,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 2361.0,
+   "clim_mean": 14.57,
+   "anomaly": 0.6,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 23.9,
+     "tmin": 13.4,
+     "uv_max": 8.8,
+     "apparent_max": 25.2
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 22.0,
+     "tmin": 13.5,
+     "uv_max": 3.15,
+     "apparent_max": 22.8
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 23.7,
+     "tmin": 12.6,
+     "uv_max": 4.75,
+     "apparent_max": 25.6
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 24.2,
+     "tmin": 13.9,
+     "uv_max": 8.95,
+     "apparent_max": 25.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 23.9,
+     "tmin": 11.2,
+     "uv_max": 8.65,
+     "apparent_max": 24.2
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 22.6,
+     "tmin": 12.2,
+     "uv_max": 9.15,
+     "apparent_max": 21.9
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 22.7,
+     "tmin": 13.2,
+     "uv_max": 3.5,
+     "apparent_max": 23.9
+    }
+   ]
+  },
+  {
+   "id": "huancavelica",
+   "name": "Huancavelica",
+   "kind": "city",
+   "lat": -12.7867,
+   "lon": -74.9764,
+   "temp": 9.3,
+   "apparent": 8.8,
+   "humidity": 93,
+   "uv": 0.0,
+   "elevation": 3673.0,
+   "clim_mean": 7.8,
+   "anomaly": 1.5,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 17.2,
+     "tmin": 7.2,
+     "uv_max": 9.2,
+     "apparent_max": 17.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 17.5,
+     "tmin": 7.3,
+     "uv_max": 6.6,
+     "apparent_max": 17.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 16.5,
+     "tmin": 7.9,
+     "uv_max": 10.55,
+     "apparent_max": 17.9
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 17.0,
+     "tmin": 6.8,
+     "uv_max": 7.5,
+     "apparent_max": 18.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 18.4,
+     "tmin": 2.9,
+     "uv_max": 9.55,
+     "apparent_max": 18.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 17.3,
+     "tmin": 6.5,
+     "uv_max": 6.85,
+     "apparent_max": 16.7
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 17.3,
+     "tmin": 4.7,
+     "uv_max": 8.7,
+     "apparent_max": 18.0
+    }
+   ]
+  },
+  {
+   "id": "cerro-de-pasco",
+   "name": "Cerro de Pasco",
+   "kind": "city",
+   "lat": -10.6864,
+   "lon": -76.2623,
+   "temp": 5.4,
+   "apparent": 3.3,
+   "humidity": 98,
+   "uv": 0.0,
+   "elevation": 4314.0,
+   "clim_mean": 2.71,
+   "anomaly": 2.7,
+   "risk_index": 0.0,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 12.0,
+     "tmin": 3.4,
+     "uv_max": 9.55,
+     "apparent_max": 9.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 12.2,
+     "tmin": 3.1,
+     "uv_max": 7.6,
+     "apparent_max": 10.5
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 12.0,
+     "tmin": 3.9,
+     "uv_max": 6.45,
+     "apparent_max": 9.7
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 13.7,
+     "tmin": 2.6,
+     "uv_max": 8.15,
+     "apparent_max": 12.6
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 15.3,
+     "tmin": 0.5,
+     "uv_max": 10.4,
+     "apparent_max": 13.9
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 12.0,
+     "tmin": 3.3,
+     "uv_max": 7.25,
+     "apparent_max": 9.7
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 12.1,
+     "tmin": 4.0,
+     "uv_max": 8.75,
+     "apparent_max": 9.1
+    }
+   ]
+  },
+  {
+   "id": "miraflores",
+   "name": "Miraflores",
+   "kind": "district",
+   "lat": -12.1219,
+   "lon": -77.0297,
+   "temp": 25.0,
+   "apparent": 28.0,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 86.0,
+   "clim_mean": 18.54,
+   "anomaly": 6.5,
+   "risk_index": 24.6,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.8,
+     "tmin": 24.3,
+     "uv_max": 8.05,
+     "apparent_max": 31.2
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.7,
+     "tmin": 24.1,
+     "uv_max": 7.65,
+     "apparent_max": 31.7
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.0,
+     "tmin": 24.3,
+     "uv_max": 8.6,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.1,
+     "tmin": 24.7,
+     "uv_max": 7.25,
+     "apparent_max": 32.0
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.1,
+     "tmin": 24.6,
+     "uv_max": 8.05,
+     "apparent_max": 32.2
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.7,
+     "tmin": 24.7,
+     "uv_max": 8.55,
+     "apparent_max": 31.5
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.0,
+     "tmin": 24.7,
+     "uv_max": 7.5,
+     "apparent_max": 32.4
+    }
+   ]
+  },
+  {
+   "id": "san-isidro",
+   "name": "San Isidro",
+   "kind": "district",
+   "lat": -12.0977,
+   "lon": -77.0365,
+   "temp": 24.9,
+   "apparent": 27.8,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 109.0,
+   "clim_mean": 18.39,
+   "anomaly": 6.5,
+   "risk_index": 23.7,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.6,
+     "tmin": 24.1,
+     "uv_max": 8.05,
+     "apparent_max": 30.9
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.5,
+     "tmin": 24.0,
+     "uv_max": 7.65,
+     "apparent_max": 31.5
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 27.8,
+     "tmin": 24.2,
+     "uv_max": 8.6,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.0,
+     "tmin": 24.5,
+     "uv_max": 7.25,
+     "apparent_max": 31.8
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 27.9,
+     "tmin": 24.4,
+     "uv_max": 8.05,
+     "apparent_max": 32.0
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.5,
+     "tmin": 24.6,
+     "uv_max": 8.55,
+     "apparent_max": 31.2
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.8,
+     "tmin": 24.5,
+     "uv_max": 7.5,
+     "apparent_max": 32.1
+    }
+   ]
+  },
+  {
+   "id": "surco",
+   "name": "Santiago de Surco",
+   "kind": "district",
+   "lat": -12.145,
+   "lon": -76.993,
+   "temp": 24.3,
+   "apparent": 27.7,
+   "humidity": 87,
+   "uv": 0.0,
+   "elevation": 88.0,
+   "clim_mean": 17.93,
+   "anomaly": 6.4,
+   "risk_index": 23.6,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.3,
+     "tmin": 23.4,
+     "uv_max": 8.05,
+     "apparent_max": 31.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.1,
+     "tmin": 23.4,
+     "uv_max": 7.65,
+     "apparent_max": 31.7
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 29.0,
+     "tmin": 23.6,
+     "uv_max": 8.6,
+     "apparent_max": 33.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.5,
+     "tmin": 23.7,
+     "uv_max": 7.25,
+     "apparent_max": 32.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.1,
+     "tmin": 23.7,
+     "uv_max": 8.05,
+     "apparent_max": 33.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.8,
+     "tmin": 24.3,
+     "uv_max": 8.55,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.5,
+     "tmin": 23.7,
+     "uv_max": 7.5,
+     "apparent_max": 34.2
+    }
+   ]
+  },
+  {
+   "id": "la-molina",
+   "name": "La Molina",
+   "kind": "district",
+   "lat": -12.08,
+   "lon": -76.905,
+   "temp": 21.5,
+   "apparent": 25.0,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 357.0,
+   "clim_mean": 17.08,
+   "anomaly": 4.4,
+   "risk_index": 10.9,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.0,
+     "tmin": 20.9,
+     "uv_max": 7.2,
+     "apparent_max": 31.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 26.2,
+     "tmin": 20.9,
+     "uv_max": 6.85,
+     "apparent_max": 29.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.6,
+     "tmin": 21.0,
+     "uv_max": 8.75,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.7,
+     "tmin": 20.9,
+     "uv_max": 8.1,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 30.6,
+     "tmin": 21.1,
+     "uv_max": 7.45,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.1,
+     "tmin": 21.8,
+     "uv_max": 8.5,
+     "apparent_max": 31.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.5,
+     "tmin": 21.3,
+     "uv_max": 7.9,
+     "apparent_max": 33.5
+    }
+   ]
+  },
+  {
+   "id": "ate",
+   "name": "Ate",
+   "kind": "district",
+   "lat": -12.0258,
+   "lon": -76.919,
+   "temp": 21.5,
+   "apparent": 25.0,
+   "humidity": 94,
+   "uv": 0.0,
+   "elevation": 359.0,
+   "clim_mean": 17.26,
+   "anomaly": 4.2,
+   "risk_index": 10.9,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.0,
+     "tmin": 20.9,
+     "uv_max": 8.05,
+     "apparent_max": 31.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 26.2,
+     "tmin": 20.9,
+     "uv_max": 7.6,
+     "apparent_max": 29.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.6,
+     "tmin": 21.0,
+     "uv_max": 8.1,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.7,
+     "tmin": 20.9,
+     "uv_max": 7.95,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 30.6,
+     "tmin": 21.1,
+     "uv_max": 7.85,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.1,
+     "tmin": 21.8,
+     "uv_max": 8.9,
+     "apparent_max": 31.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.5,
+     "tmin": 21.3,
+     "uv_max": 7.95,
+     "apparent_max": 33.5
+    }
+   ]
+  },
+  {
+   "id": "sjl",
+   "name": "San Juan de Lurigancho",
+   "kind": "district",
+   "lat": -11.977,
+   "lon": -77.008,
+   "temp": 24.2,
+   "apparent": 28.0,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 234.0,
+   "clim_mean": 18.88,
+   "anomaly": 5.3,
+   "risk_index": 24.6,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 30.1,
+     "tmin": 23.1,
+     "uv_max": 8.05,
+     "apparent_max": 33.9
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.4,
+     "tmin": 23.0,
+     "uv_max": 7.6,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 30.4,
+     "tmin": 23.4,
+     "uv_max": 8.1,
+     "apparent_max": 35.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 30.0,
+     "tmin": 23.5,
+     "uv_max": 7.95,
+     "apparent_max": 34.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 31.2,
+     "tmin": 23.3,
+     "uv_max": 7.85,
+     "apparent_max": 34.4
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.4,
+     "tmin": 23.7,
+     "uv_max": 8.9,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.5,
+     "tmin": 23.5,
+     "uv_max": 7.95,
+     "apparent_max": 34.6
+    }
+   ]
+  },
+  {
+   "id": "ves",
+   "name": "Villa El Salvador",
+   "kind": "district",
+   "lat": -12.213,
+   "lon": -76.933,
+   "temp": 23.2,
+   "apparent": 26.0,
+   "humidity": 92,
+   "uv": 0.0,
+   "elevation": 189.0,
+   "clim_mean": 16.67,
+   "anomaly": 6.5,
+   "risk_index": 15.8,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 25.9,
+     "tmin": 23.0,
+     "uv_max": 7.4,
+     "apparent_max": 29.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 26.5,
+     "tmin": 22.6,
+     "uv_max": 7.7,
+     "apparent_max": 29.7
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 26.8,
+     "tmin": 22.7,
+     "uv_max": 9.2,
+     "apparent_max": 31.0
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 26.8,
+     "tmin": 23.1,
+     "uv_max": 7.45,
+     "apparent_max": 30.6
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 26.7,
+     "tmin": 22.8,
+     "uv_max": 7.45,
+     "apparent_max": 30.6
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 26.7,
+     "tmin": 23.4,
+     "uv_max": 8.75,
+     "apparent_max": 30.9
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.2,
+     "tmin": 22.8,
+     "uv_max": 7.8,
+     "apparent_max": 31.8
+    }
+   ]
+  },
+  {
+   "id": "callao",
+   "name": "Callao",
+   "kind": "district",
+   "lat": -12.0566,
+   "lon": -77.1181,
+   "temp": 25.4,
+   "apparent": 28.6,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 26.0,
+   "clim_mean": 18.86,
+   "anomaly": 6.5,
+   "risk_index": 27.4,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.1,
+     "tmin": 24.6,
+     "uv_max": 8.05,
+     "apparent_max": 31.8
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.0,
+     "tmin": 24.5,
+     "uv_max": 7.65,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.3,
+     "tmin": 24.7,
+     "uv_max": 8.6,
+     "apparent_max": 32.9
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.5,
+     "tmin": 25.0,
+     "uv_max": 7.25,
+     "apparent_max": 32.6
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.4,
+     "tmin": 24.9,
+     "uv_max": 8.05,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.0,
+     "tmin": 25.1,
+     "uv_max": 8.55,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.3,
+     "tmin": 25.0,
+     "uv_max": 7.5,
+     "apparent_max": 33.0
+    }
+   ]
+  },
+  {
+   "id": "comas",
+   "name": "Comas",
+   "kind": "district",
+   "lat": -11.937,
+   "lon": -77.05,
+   "temp": 25.2,
+   "apparent": 28.2,
+   "humidity": 80,
+   "uv": 0.0,
+   "elevation": 118.0,
+   "clim_mean": 18.6,
+   "anomaly": 6.6,
+   "risk_index": 24.9,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 29.5,
+     "tmin": 24.2,
+     "uv_max": 7.65,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 29.2,
+     "tmin": 24.2,
+     "uv_max": 6.75,
+     "apparent_max": 33.0
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 30.1,
+     "tmin": 24.7,
+     "uv_max": 7.8,
+     "apparent_max": 34.2
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 29.5,
+     "tmin": 24.5,
+     "uv_max": 7.75,
+     "apparent_max": 33.5
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.4,
+     "tmin": 24.3,
+     "uv_max": 7.85,
+     "apparent_max": 33.8
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 29.5,
+     "tmin": 24.8,
+     "uv_max": 8.4,
+     "apparent_max": 33.9
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 30.0,
+     "tmin": 24.7,
+     "uv_max": 7.75,
+     "apparent_max": 33.9
+    }
+   ]
+  },
+  {
+   "id": "independencia",
+   "name": "Independencia",
+   "kind": "district",
+   "lat": -11.993,
+   "lon": -77.054,
+   "temp": 25.2,
+   "apparent": 28.1,
+   "humidity": 81,
+   "uv": 0.0,
+   "elevation": 91.0,
+   "clim_mean": 18.68,
+   "anomaly": 6.5,
+   "risk_index": 24.6,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 28.7,
+     "tmin": 24.2,
+     "uv_max": 8.05,
+     "apparent_max": 31.6
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.6,
+     "tmin": 24.1,
+     "uv_max": 7.6,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 29.0,
+     "tmin": 24.6,
+     "uv_max": 8.1,
+     "apparent_max": 33.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 29.0,
+     "tmin": 24.6,
+     "uv_max": 7.95,
+     "apparent_max": 32.6
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.1,
+     "tmin": 24.5,
+     "uv_max": 7.85,
+     "apparent_max": 33.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.7,
+     "tmin": 24.8,
+     "uv_max": 8.9,
+     "apparent_max": 32.5
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.1,
+     "tmin": 24.7,
+     "uv_max": 7.95,
+     "apparent_max": 33.0
+    }
+   ]
+  },
+  {
+   "id": "chorrillos",
+   "name": "Chorrillos",
+   "kind": "district",
+   "lat": -12.169,
+   "lon": -77.017,
+   "temp": 24.1,
+   "apparent": 27.4,
+   "humidity": 92,
+   "uv": 0.0,
+   "elevation": 46.0,
+   "clim_mean": 17.66,
+   "anomaly": 6.4,
+   "risk_index": 22.6,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 26.8,
+     "tmin": 23.9,
+     "uv_max": 8.05,
+     "apparent_max": 30.6
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.4,
+     "tmin": 23.5,
+     "uv_max": 7.65,
+     "apparent_max": 31.2
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 27.7,
+     "tmin": 23.6,
+     "uv_max": 8.6,
+     "apparent_max": 32.5
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 27.7,
+     "tmin": 24.0,
+     "uv_max": 7.25,
+     "apparent_max": 32.0
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 27.6,
+     "tmin": 23.7,
+     "uv_max": 8.05,
+     "apparent_max": 32.0
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.6,
+     "tmin": 24.3,
+     "uv_max": 8.55,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.1,
+     "tmin": 23.7,
+     "uv_max": 7.5,
+     "apparent_max": 33.2
+    }
+   ]
+  },
+  {
+   "id": "san-borja",
+   "name": "San Borja",
+   "kind": "district",
+   "lat": -12.1,
+   "lon": -77.001,
+   "temp": 23.6,
+   "apparent": 26.7,
+   "humidity": 87,
+   "uv": 0.0,
+   "elevation": 153.0,
+   "clim_mean": 17.3,
+   "anomaly": 6.3,
+   "risk_index": 18.9,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.6,
+     "tmin": 22.7,
+     "uv_max": 8.05,
+     "apparent_max": 30.7
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.4,
+     "tmin": 22.7,
+     "uv_max": 7.65,
+     "apparent_max": 30.7
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.3,
+     "tmin": 22.9,
+     "uv_max": 8.6,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 27.9,
+     "tmin": 23.1,
+     "uv_max": 7.25,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.4,
+     "tmin": 23.1,
+     "uv_max": 8.05,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.1,
+     "tmin": 23.7,
+     "uv_max": 8.55,
+     "apparent_max": 31.8
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 28.9,
+     "tmin": 23.1,
+     "uv_max": 7.5,
+     "apparent_max": 33.2
+    }
+   ]
+  },
+  {
+   "id": "lince",
+   "name": "Lince",
+   "kind": "district",
+   "lat": -12.084,
+   "lon": -77.036,
+   "temp": 24.9,
+   "apparent": 27.8,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 116.0,
+   "clim_mean": 18.43,
+   "anomaly": 6.5,
+   "risk_index": 23.7,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.7,
+     "tmin": 24.2,
+     "uv_max": 8.05,
+     "apparent_max": 31.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.6,
+     "tmin": 24.0,
+     "uv_max": 7.65,
+     "apparent_max": 31.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 8.6,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.0,
+     "tmin": 24.6,
+     "uv_max": 7.25,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.0,
+     "tmin": 24.5,
+     "uv_max": 8.05,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.6,
+     "tmin": 24.6,
+     "uv_max": 8.55,
+     "apparent_max": 31.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.9,
+     "tmin": 24.6,
+     "uv_max": 7.5,
+     "apparent_max": 32.2
+    }
+   ]
+  },
+  {
+   "id": "rimac",
+   "name": "Rímac",
+   "kind": "district",
+   "lat": -12.029,
+   "lon": -77.043,
+   "temp": 24.9,
+   "apparent": 27.8,
+   "humidity": 84,
+   "uv": 0.0,
+   "elevation": 123.0,
+   "clim_mean": 18.52,
+   "anomaly": 6.4,
+   "risk_index": 23.7,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.7,
+     "tmin": 24.2,
+     "uv_max": 8.05,
+     "apparent_max": 31.0
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.6,
+     "tmin": 24.0,
+     "uv_max": 7.6,
+     "apparent_max": 31.6
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 8.1,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.0,
+     "tmin": 24.6,
+     "uv_max": 7.95,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.0,
+     "tmin": 24.5,
+     "uv_max": 7.85,
+     "apparent_max": 32.1
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 27.6,
+     "tmin": 24.6,
+     "uv_max": 8.9,
+     "apparent_max": 31.3
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 27.9,
+     "tmin": 24.6,
+     "uv_max": 7.95,
+     "apparent_max": 32.2
+    }
+   ]
+  },
+  {
+   "id": "carabayllo",
+   "name": "Carabayllo",
+   "kind": "district",
+   "lat": -11.855,
+   "lon": -77.033,
+   "temp": 24.2,
+   "apparent": 27.1,
+   "humidity": 82,
+   "uv": 0.0,
+   "elevation": 236.0,
+   "clim_mean": 17.92,
+   "anomaly": 6.3,
+   "risk_index": 20.2,
+   "risk_level": "bajo",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 29.1,
+     "tmin": 23.3,
+     "uv_max": 7.65,
+     "apparent_max": 31.8
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 28.0,
+     "tmin": 23.3,
+     "uv_max": 6.75,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 29.4,
+     "tmin": 23.8,
+     "uv_max": 7.8,
+     "apparent_max": 33.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.8,
+     "tmin": 23.5,
+     "uv_max": 7.75,
+     "apparent_max": 33.1
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 28.3,
+     "tmin": 23.3,
+     "uv_max": 7.85,
+     "apparent_max": 32.9
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.5,
+     "tmin": 23.9,
+     "uv_max": 8.4,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.3,
+     "tmin": 23.7,
+     "uv_max": 7.75,
+     "apparent_max": 33.1
+    }
+   ]
+  },
+  {
+   "id": "pachacamac",
+   "name": "Pachacámac",
+   "kind": "district",
+   "lat": -12.231,
+   "lon": -76.859,
+   "temp": 25.1,
+   "apparent": 28.2,
+   "humidity": 82,
+   "uv": 0.0,
+   "elevation": 68.0,
+   "clim_mean": 17.89,
+   "anomaly": 7.2,
+   "risk_index": 25.2,
+   "risk_level": "moderado",
+   "forecast": [
+    {
+     "date": "2026-11-29",
+     "tmax": 27.6,
+     "tmin": 23.9,
+     "uv_max": 7.4,
+     "apparent_max": 31.1
+    },
+    {
+     "date": "2026-11-30",
+     "tmax": 27.9,
+     "tmin": 23.8,
+     "uv_max": 7.7,
+     "apparent_max": 32.4
+    },
+    {
+     "date": "2026-12-01",
+     "tmax": 28.8,
+     "tmin": 24.1,
+     "uv_max": 9.2,
+     "apparent_max": 33.4
+    },
+    {
+     "date": "2026-12-02",
+     "tmax": 28.8,
+     "tmin": 24.0,
+     "uv_max": 7.45,
+     "apparent_max": 32.9
+    },
+    {
+     "date": "2026-12-03",
+     "tmax": 29.0,
+     "tmin": 23.1,
+     "uv_max": 7.45,
+     "apparent_max": 33.3
+    },
+    {
+     "date": "2026-12-04",
+     "tmax": 28.6,
+     "tmin": 24.1,
+     "uv_max": 8.75,
+     "apparent_max": 33.4
+    },
+    {
+     "date": "2026-12-05",
+     "tmax": 29.0,
+     "tmin": 22.9,
+     "uv_max": 7.8,
+     "apparent_max": 33.6
+    }
+   ]
+  }
+ ]
+}
