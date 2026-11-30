@@ -2,6 +2,8 @@
 
 Mapa 3D interactivo con datos públicos en vivo que muestra **qué tan caliente está el Perú ahora comparado con lo normal para esta fecha y hora**. Cada ciudad principal y cada distrito de Lima es una columna cuya altura y color dependen de la *anomalía de calor*, más un índice propio de riesgo por calor.
 
+**Demo en vivo: https://20223017-collab.github.io/pulso-calor-peru/**
+
 ![Captura de la aplicación](docs/captura.png)
 
 > Sitio 100 % estático: sin servidor, sin claves de API, sin servicios de pago. Se actualiza solo cada hora con GitHub Actions y se publica en GitHub Pages.
