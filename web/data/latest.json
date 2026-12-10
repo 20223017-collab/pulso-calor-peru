@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-10T07:03:58+00:00",
- "observed_at_local": "2026-12-10T01:30",
+ "updated_at": "2026-12-10T23:57:01+00:00",
+ "observed_at_local": "2026-12-10T18:45",
  "stale": false,
  "climatology": {
   "years": "últimos 10 años completos",
@@ -15,64 +15,64 @@
    "kind": "city",
    "lat": -12.0464,
    "lon": -77.0428,
-   "temp": 24.2,
-   "apparent": 27.2,
-   "humidity": 84,
+   "temp": 25.8,
+   "apparent": 28.5,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 139.0,
-   "clim_mean": 18.22,
+   "clim_mean": 19.81,
    "anomaly": 6.0,
-   "risk_index": 20.9,
-   "risk_level": "bajo",
+   "risk_index": 26.1,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.6,
-     "tmin": 23.4,
-     "uv_max": 9.85,
-     "apparent_max": 31.5
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 24.5,
-     "uv_max": 9.75,
-     "apparent_max": 31.2
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.9,
-     "apparent_max": 31.3
-    },
-    {
-     "date": "2026-12-13",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.45,
-     "apparent_max": 30.6
-    },
-    {
-     "date": "2026-12-14",
      "tmax": 27.8,
-     "tmin": 24.0,
-     "uv_max": 9.85,
-     "apparent_max": 30.9
-    },
-    {
-     "date": "2026-12-15",
-     "tmax": 27.9,
-     "tmin": 24.2,
-     "uv_max": 8.45,
+     "tmin": 23.6,
+     "uv_max": 9.75,
      "apparent_max": 31.4
     },
     {
-     "date": "2026-12-16",
-     "tmax": 27.9,
+     "date": "2026-12-11",
+     "tmax": 27.4,
      "tmin": 24.6,
-     "uv_max": 7.25,
-     "apparent_max": 32.6
+     "uv_max": 9.9,
+     "apparent_max": 32.7
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 28.9,
+     "tmin": 24.3,
+     "uv_max": 9.15,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-13",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 9.7,
+     "apparent_max": 30.3
+    },
+    {
+     "date": "2026-12-14",
+     "tmax": 28.6,
+     "tmin": 24.0,
+     "uv_max": 8.45,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-15",
+     "tmax": 28.1,
+     "tmin": 24.9,
+     "uv_max": 9.85,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-16",
+     "tmax": 28.4,
+     "tmin": 24.3,
+     "uv_max": 5.3,
+     "apparent_max": 32.0
     }
    ]
   },
@@ -82,64 +82,64 @@
    "kind": "city",
    "lat": -16.409,
    "lon": -71.5375,
-   "temp": 13.2,
-   "apparent": 12.7,
-   "humidity": 76,
+   "temp": 17.1,
+   "apparent": 17.0,
+   "humidity": 69,
    "uv": 0.0,
    "elevation": 2322.0,
-   "clim_mean": 12.61,
-   "anomaly": 0.6,
+   "clim_mean": 16.1,
+   "anomaly": 1.0,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 25.0,
-     "tmin": 12.1,
-     "uv_max": 10.85,
-     "apparent_max": 23.9
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 24.7,
-     "tmin": 11.2,
-     "uv_max": 10.6,
+     "tmax": 24.9,
+     "tmin": 11.0,
+     "uv_max": 10.8,
      "apparent_max": 23.7
     },
     {
-     "date": "2026-12-12",
-     "tmax": 25.4,
-     "tmin": 11.6,
-     "uv_max": 10.9,
+     "date": "2026-12-11",
+     "tmax": 25.1,
+     "tmin": 11.4,
+     "uv_max": 10.85,
      "apparent_max": 24.5
     },
     {
+     "date": "2026-12-12",
+     "tmax": 25.6,
+     "tmin": 11.2,
+     "uv_max": 10.9,
+     "apparent_max": 24.8
+    },
+    {
      "date": "2026-12-13",
-     "tmax": 24.1,
-     "tmin": 12.2,
-     "uv_max": 10.3,
-     "apparent_max": 24.0
+     "tmax": 24.0,
+     "tmin": 11.9,
+     "uv_max": 10.85,
+     "apparent_max": 24.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 25.5,
+     "tmax": 26.2,
      "tmin": 12.4,
-     "uv_max": 10.85,
-     "apparent_max": 25.3
+     "uv_max": 10.8,
+     "apparent_max": 25.4
     },
     {
      "date": "2026-12-15",
-     "tmax": 26.4,
-     "tmin": 12.9,
+     "tmax": 25.8,
+     "tmin": 13.1,
      "uv_max": 10.8,
-     "apparent_max": 25.8
+     "apparent_max": 24.9
     },
     {
      "date": "2026-12-16",
-     "tmax": 26.3,
-     "tmin": 12.4,
+     "tmax": 26.5,
+     "tmin": 13.2,
      "uv_max": 10.8,
-     "apparent_max": 25.3
+     "apparent_max": 24.9
     }
    ]
   },
@@ -149,64 +149,64 @@
    "kind": "city",
    "lat": -8.1116,
    "lon": -79.0288,
-   "temp": 26.3,
-   "apparent": 30.5,
+   "temp": 26.8,
+   "apparent": 31.0,
    "humidity": 80,
    "uv": 0.0,
    "elevation": 38.0,
-   "clim_mean": 18.78,
-   "anomaly": 7.5,
-   "risk_index": 35.2,
+   "clim_mean": 20.18,
+   "anomaly": 6.6,
+   "risk_index": 37.5,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.6,
-     "tmin": 26.1,
-     "uv_max": 7.95,
-     "apparent_max": 34.6
+     "tmax": 29.8,
+     "tmin": 26.0,
+     "uv_max": 8.6,
+     "apparent_max": 35.4
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.5,
-     "tmin": 25.9,
-     "uv_max": 9.0,
-     "apparent_max": 34.1
+     "tmax": 30.0,
+     "tmin": 26.0,
+     "uv_max": 8.55,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.2,
-     "tmin": 26.2,
-     "uv_max": 9.55,
-     "apparent_max": 33.2
+     "tmax": 29.8,
+     "tmin": 26.5,
+     "uv_max": 8.65,
+     "apparent_max": 34.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 29.0,
+     "tmax": 29.4,
      "tmin": 26.1,
-     "uv_max": 7.75,
-     "apparent_max": 31.9
+     "uv_max": 7.85,
+     "apparent_max": 32.6
     },
     {
      "date": "2026-12-14",
-     "tmax": 29.3,
+     "tmax": 29.2,
      "tmin": 25.8,
-     "uv_max": 9.2,
-     "apparent_max": 33.2
+     "uv_max": 8.8,
+     "apparent_max": 32.3
     },
     {
      "date": "2026-12-15",
-     "tmax": 29.7,
-     "tmin": 26.1,
-     "uv_max": 9.45,
-     "apparent_max": 33.2
+     "tmax": 30.0,
+     "tmin": 26.2,
+     "uv_max": 8.55,
+     "apparent_max": 34.4
     },
     {
      "date": "2026-12-16",
      "tmax": 29.6,
-     "tmin": 26.6,
-     "uv_max": 7.8,
-     "apparent_max": 33.3
+     "tmin": 26.5,
+     "uv_max": 7.15,
+     "apparent_max": 33.8
     }
    ]
   },
@@ -216,64 +216,64 @@
    "kind": "city",
    "lat": -6.7714,
    "lon": -79.8409,
-   "temp": 25.1,
-   "apparent": 31.3,
-   "humidity": 98,
+   "temp": 26.9,
+   "apparent": 31.1,
+   "humidity": 85,
    "uv": 0.0,
    "elevation": 34.0,
-   "clim_mean": 19.27,
+   "clim_mean": 21.14,
    "anomaly": 5.8,
-   "risk_index": 41.6,
+   "risk_index": 39.3,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.6,
-     "tmin": 24.9,
-     "uv_max": 8.35,
-     "apparent_max": 35.3
+     "tmax": 30.0,
+     "tmin": 25.5,
+     "uv_max": 8.4,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-11",
-     "tmax": 30.0,
-     "tmin": 25.0,
-     "uv_max": 8.3,
-     "apparent_max": 35.5
+     "tmax": 30.4,
+     "tmin": 25.3,
+     "uv_max": 9.0,
+     "apparent_max": 36.3
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.5,
-     "tmin": 25.3,
-     "uv_max": 8.3,
-     "apparent_max": 34.3
+     "tmax": 30.3,
+     "tmin": 25.5,
+     "uv_max": 7.1,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 29.4,
-     "tmin": 24.9,
-     "uv_max": 7.9,
-     "apparent_max": 34.2
+     "tmax": 29.3,
+     "tmin": 25.4,
+     "uv_max": 6.25,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-14",
-     "tmax": 30.0,
-     "tmin": 25.4,
-     "uv_max": 9.05,
-     "apparent_max": 34.7
+     "tmax": 30.1,
+     "tmin": 25.3,
+     "uv_max": 8.2,
+     "apparent_max": 34.6
     },
     {
      "date": "2026-12-15",
      "tmax": 30.8,
-     "tmin": 25.3,
-     "uv_max": 8.7,
+     "tmin": 25.7,
+     "uv_max": 9.05,
      "apparent_max": 35.6
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.8,
-     "tmin": 25.6,
-     "uv_max": 7.5,
-     "apparent_max": 35.2
+     "tmax": 31.2,
+     "tmin": 25.8,
+     "uv_max": 7.75,
+     "apparent_max": 35.9
     }
    ]
   },
@@ -283,64 +283,64 @@
    "kind": "city",
    "lat": -5.1945,
    "lon": -80.6328,
-   "temp": 25.5,
-   "apparent": 31.8,
-   "humidity": 94,
+   "temp": 25.2,
+   "apparent": 31.1,
+   "humidity": 95,
    "uv": 0.0,
    "elevation": 34.0,
-   "clim_mean": 20.75,
-   "anomaly": 4.8,
-   "risk_index": 44.0,
+   "clim_mean": 26.11,
+   "anomaly": -0.9,
+   "risk_index": 40.6,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 31.5,
-     "tmin": 24.6,
-     "uv_max": 8.85,
-     "apparent_max": 38.4
+     "tmax": 31.3,
+     "tmin": 24.5,
+     "uv_max": 9.2,
+     "apparent_max": 38.3
     },
     {
      "date": "2026-12-11",
-     "tmax": 31.8,
+     "tmax": 32.0,
      "tmin": 24.6,
-     "uv_max": 4.65,
-     "apparent_max": 36.3
+     "uv_max": 8.25,
+     "apparent_max": 38.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 30.5,
-     "tmin": 25.1,
-     "uv_max": 8.65,
-     "apparent_max": 35.4
+     "tmax": 30.7,
+     "tmin": 25.3,
+     "uv_max": 9.2,
+     "apparent_max": 37.3
     },
     {
      "date": "2026-12-13",
-     "tmax": 31.9,
-     "tmin": 24.5,
-     "uv_max": 9.05,
-     "apparent_max": 36.2
+     "tmax": 32.0,
+     "tmin": 24.8,
+     "uv_max": 7.85,
+     "apparent_max": 38.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 32.2,
+     "tmax": 31.8,
      "tmin": 24.8,
-     "uv_max": 9.15,
-     "apparent_max": 37.4
+     "uv_max": 9.45,
+     "apparent_max": 37.8
     },
     {
      "date": "2026-12-15",
-     "tmax": 31.5,
-     "tmin": 24.6,
-     "uv_max": 8.75,
-     "apparent_max": 36.1
+     "tmax": 32.4,
+     "tmin": 24.8,
+     "uv_max": 9.45,
+     "apparent_max": 36.3
     },
     {
      "date": "2026-12-16",
-     "tmax": 32.0,
-     "tmin": 24.7,
-     "uv_max": 9.1,
-     "apparent_max": 37.5
+     "tmax": 32.2,
+     "tmin": 25.1,
+     "uv_max": 9.0,
+     "apparent_max": 38.1
     }
    ]
   },
@@ -350,64 +350,64 @@
    "kind": "city",
    "lat": -3.7491,
    "lon": -73.2538,
-   "temp": 24.6,
-   "apparent": 30.3,
-   "humidity": 98,
+   "temp": 26.1,
+   "apparent": 32.1,
+   "humidity": 93,
    "uv": 0.0,
    "elevation": 94.0,
-   "clim_mean": 24.8,
+   "clim_mean": 26.35,
    "anomaly": -0.2,
-   "risk_index": 36.7,
+   "risk_index": 45.3,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.9,
-     "tmin": 24.4,
-     "uv_max": 8.95,
-     "apparent_max": 33.8
+     "tmax": 27.5,
+     "tmin": 24.5,
+     "uv_max": 8.7,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.1,
-     "tmin": 24.7,
-     "uv_max": 8.95,
-     "apparent_max": 35.9
+     "tmax": 29.0,
+     "tmin": 24.9,
+     "uv_max": 7.7,
+     "apparent_max": 35.3
     },
     {
      "date": "2026-12-12",
-     "tmax": 31.6,
-     "tmin": 24.8,
-     "uv_max": 8.9,
-     "apparent_max": 38.7
+     "tmax": 30.6,
+     "tmin": 25.0,
+     "uv_max": 8.25,
+     "apparent_max": 37.4
     },
     {
      "date": "2026-12-13",
-     "tmax": 30.8,
-     "tmin": 24.6,
-     "uv_max": 8.9,
-     "apparent_max": 37.3
+     "tmax": 28.9,
+     "tmin": 24.5,
+     "uv_max": 8.45,
+     "apparent_max": 36.1
     },
     {
      "date": "2026-12-14",
-     "tmax": 31.6,
-     "tmin": 24.8,
+     "tmax": 31.1,
+     "tmin": 25.1,
      "uv_max": 8.95,
-     "apparent_max": 36.5
+     "apparent_max": 37.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 31.4,
-     "tmin": 24.3,
-     "uv_max": 9.65,
-     "apparent_max": 38.3
+     "tmax": 31.5,
+     "tmin": 24.7,
+     "uv_max": 8.95,
+     "apparent_max": 38.5
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.3,
-     "tmin": 24.7,
-     "uv_max": 8.85,
-     "apparent_max": 36.3
+     "tmax": 29.9,
+     "tmin": 24.6,
+     "uv_max": 8.0,
+     "apparent_max": 34.7
     }
    ]
   },
@@ -417,64 +417,64 @@
    "kind": "city",
    "lat": -8.3791,
    "lon": -74.5539,
-   "temp": 25.1,
-   "apparent": 30.2,
-   "humidity": 93,
+   "temp": 28.1,
+   "apparent": 33.3,
+   "humidity": 81,
    "uv": 0.0,
    "elevation": 157.0,
-   "clim_mean": 24.37,
-   "anomaly": 0.7,
-   "risk_index": 36.2,
+   "clim_mean": 26.62,
+   "anomaly": 1.5,
+   "risk_index": 46.2,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 33.0,
-     "tmin": 24.5,
-     "uv_max": 9.25,
-     "apparent_max": 39.5
+     "tmax": 32.5,
+     "tmin": 25.1,
+     "uv_max": 8.9,
+     "apparent_max": 38.2
     },
     {
      "date": "2026-12-11",
-     "tmax": 33.0,
+     "tmax": 32.9,
      "tmin": 24.6,
-     "uv_max": 8.5,
-     "apparent_max": 38.9
+     "uv_max": 8.45,
+     "apparent_max": 39.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 32.7,
-     "tmin": 24.7,
-     "uv_max": 9.2,
-     "apparent_max": 39.9
+     "tmax": 33.5,
+     "tmin": 25.0,
+     "uv_max": 8.1,
+     "apparent_max": 40.5
     },
     {
      "date": "2026-12-13",
-     "tmax": 31.4,
-     "tmin": 24.9,
-     "uv_max": 8.25,
-     "apparent_max": 35.6
+     "tmax": 33.4,
+     "tmin": 25.0,
+     "uv_max": 8.5,
+     "apparent_max": 39.5
     },
     {
      "date": "2026-12-14",
-     "tmax": 33.3,
-     "tmin": 24.8,
-     "uv_max": 4.45,
-     "apparent_max": 40.1
+     "tmax": 33.5,
+     "tmin": 24.6,
+     "uv_max": 7.55,
+     "apparent_max": 40.4
     },
     {
      "date": "2026-12-15",
-     "tmax": 32.1,
-     "tmin": 24.8,
-     "uv_max": 9.7,
-     "apparent_max": 37.8
+     "tmax": 30.8,
+     "tmin": 25.5,
+     "uv_max": 9.2,
+     "apparent_max": 36.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 31.9,
-     "tmin": 24.3,
-     "uv_max": 8.6,
-     "apparent_max": 37.3
+     "tmax": 33.5,
+     "tmin": 25.2,
+     "uv_max": 7.35,
+     "apparent_max": 40.7
     }
    ]
   },
@@ -484,64 +484,64 @@
    "kind": "city",
    "lat": -13.532,
    "lon": -71.9675,
-   "temp": 10.4,
-   "apparent": 10.1,
-   "humidity": 91,
+   "temp": 13.7,
+   "apparent": 12.8,
+   "humidity": 72,
    "uv": 0.0,
    "elevation": 3338.0,
-   "clim_mean": 9.64,
-   "anomaly": 0.8,
+   "clim_mean": 13.38,
+   "anomaly": 0.3,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 21.3,
-     "tmin": 9.5,
-     "uv_max": 10.9,
-     "apparent_max": 22.9
+     "tmax": 21.9,
+     "tmin": 8.7,
+     "uv_max": 10.95,
+     "apparent_max": 23.4
     },
     {
      "date": "2026-12-11",
-     "tmax": 21.2,
-     "tmin": 8.8,
-     "uv_max": 10.35,
-     "apparent_max": 23.5
+     "tmax": 20.9,
+     "tmin": 7.2,
+     "uv_max": 10.95,
+     "apparent_max": 23.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 21.0,
-     "tmin": 8.8,
+     "tmax": 20.5,
+     "tmin": 9.1,
      "uv_max": 10.95,
-     "apparent_max": 22.7
+     "apparent_max": 22.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 19.9,
-     "tmin": 8.3,
-     "uv_max": 10.05,
-     "apparent_max": 18.2
+     "tmax": 18.0,
+     "tmin": 9.6,
+     "uv_max": 9.15,
+     "apparent_max": 17.1
     },
     {
      "date": "2026-12-14",
-     "tmax": 19.9,
-     "tmin": 7.5,
-     "uv_max": 9.4,
-     "apparent_max": 18.0
+     "tmax": 20.2,
+     "tmin": 7.6,
+     "uv_max": 10.1,
+     "apparent_max": 17.9
     },
     {
      "date": "2026-12-15",
      "tmax": 21.1,
-     "tmin": 8.0,
-     "uv_max": 11.4,
-     "apparent_max": 20.7
+     "tmin": 8.2,
+     "uv_max": 8.35,
+     "apparent_max": 21.9
     },
     {
      "date": "2026-12-16",
-     "tmax": 20.2,
-     "tmin": 10.0,
-     "uv_max": 7.4,
-     "apparent_max": 20.1
+     "tmax": 20.4,
+     "tmin": 9.8,
+     "uv_max": 6.5,
+     "apparent_max": 21.2
     }
    ]
   },
@@ -551,64 +551,64 @@
    "kind": "city",
    "lat": -15.8402,
    "lon": -70.0219,
-   "temp": 5.8,
-   "apparent": 2.2,
-   "humidity": 60,
+   "temp": 13.2,
+   "apparent": 10.9,
+   "humidity": 49,
    "uv": 0.0,
    "elevation": 3819.0,
-   "clim_mean": 7.36,
-   "anomaly": -1.6,
+   "clim_mean": 11.76,
+   "anomaly": 1.4,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 19.8,
-     "tmin": 4.2,
+     "tmax": 20.3,
+     "tmin": 3.4,
      "uv_max": 11.15,
-     "apparent_max": 19.2
+     "apparent_max": 19.6
     },
     {
      "date": "2026-12-11",
-     "tmax": 19.4,
-     "tmin": 3.9,
-     "uv_max": 10.5,
-     "apparent_max": 19.1
+     "tmax": 19.5,
+     "tmin": 4.8,
+     "uv_max": 11.2,
+     "apparent_max": 18.9
     },
     {
      "date": "2026-12-12",
-     "tmax": 20.4,
-     "tmin": 5.8,
-     "uv_max": 11.1,
-     "apparent_max": 20.8
+     "tmax": 20.3,
+     "tmin": 5.1,
+     "uv_max": 11.15,
+     "apparent_max": 19.8
     },
     {
      "date": "2026-12-13",
-     "tmax": 20.1,
-     "tmin": 6.1,
-     "uv_max": 10.35,
+     "tmax": 20.3,
+     "tmin": 6.2,
+     "uv_max": 10.95,
      "apparent_max": 19.6
     },
     {
      "date": "2026-12-14",
-     "tmax": 19.9,
-     "tmin": 4.2,
-     "uv_max": 10.55,
-     "apparent_max": 19.2
+     "tmax": 20.3,
+     "tmin": 4.3,
+     "uv_max": 10.15,
+     "apparent_max": 18.7
     },
     {
      "date": "2026-12-15",
-     "tmax": 19.8,
-     "tmin": 3.5,
-     "uv_max": 11.2,
-     "apparent_max": 17.9
+     "tmax": 19.0,
+     "tmin": 3.3,
+     "uv_max": 10.65,
+     "apparent_max": 18.4
     },
     {
      "date": "2026-12-16",
-     "tmax": 17.7,
-     "tmin": 5.9,
-     "uv_max": 11.2,
-     "apparent_max": 17.0
+     "tmax": 18.8,
+     "tmin": 6.7,
+     "uv_max": 11.0,
+     "apparent_max": 18.2
     }
    ]
   },
@@ -618,64 +618,64 @@
    "kind": "city",
    "lat": -12.0651,
    "lon": -75.2049,
-   "temp": 10.7,
-   "apparent": 9.9,
-   "humidity": 78,
+   "temp": 12.9,
+   "apparent": 12.6,
+   "humidity": 84,
    "uv": 0.0,
    "elevation": 3263.0,
-   "clim_mean": 9.32,
-   "anomaly": 1.4,
+   "clim_mean": 13.36,
+   "anomaly": -0.5,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 20.1,
-     "tmin": 8.9,
-     "uv_max": 10.8,
-     "apparent_max": 19.2
+     "tmax": 21.5,
+     "tmin": 7.0,
+     "uv_max": 10.75,
+     "apparent_max": 23.0
     },
     {
      "date": "2026-12-11",
-     "tmax": 21.7,
-     "tmin": 6.9,
-     "uv_max": 10.5,
-     "apparent_max": 22.6
+     "tmax": 20.8,
+     "tmin": 7.3,
+     "uv_max": 9.2,
+     "apparent_max": 21.4
     },
     {
      "date": "2026-12-12",
-     "tmax": 20.6,
-     "tmin": 7.7,
-     "uv_max": 9.55,
-     "apparent_max": 22.5
+     "tmax": 19.3,
+     "tmin": 8.2,
+     "uv_max": 10.4,
+     "apparent_max": 19.9
     },
     {
      "date": "2026-12-13",
-     "tmax": 20.1,
+     "tmax": 20.2,
      "tmin": 6.6,
-     "uv_max": 8.95,
-     "apparent_max": 19.6
+     "uv_max": 7.7,
+     "apparent_max": 21.7
     },
     {
      "date": "2026-12-14",
-     "tmax": 20.9,
-     "tmin": 7.8,
-     "uv_max": 8.7,
-     "apparent_max": 20.6
+     "tmax": 20.3,
+     "tmin": 8.2,
+     "uv_max": 8.5,
+     "apparent_max": 21.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 20.8,
+     "tmax": 20.3,
      "tmin": 6.7,
-     "uv_max": 9.05,
-     "apparent_max": 20.3
+     "uv_max": 8.65,
+     "apparent_max": 20.8
     },
     {
      "date": "2026-12-16",
-     "tmax": 20.5,
-     "tmin": 7.6,
-     "uv_max": 10.3,
-     "apparent_max": 19.2
+     "tmax": 21.1,
+     "tmin": 8.6,
+     "uv_max": 7.6,
+     "apparent_max": 21.5
     }
    ]
   },
@@ -685,64 +685,64 @@
    "kind": "city",
    "lat": -18.0066,
    "lon": -70.2463,
-   "temp": 19.5,
-   "apparent": 21.4,
-   "humidity": 89,
+   "temp": 21.1,
+   "apparent": 22.1,
+   "humidity": 78,
    "uv": 0.0,
    "elevation": 585.0,
-   "clim_mean": 15.07,
-   "anomaly": 4.4,
-   "risk_index": 0.0,
+   "clim_mean": 17.57,
+   "anomaly": 3.5,
+   "risk_index": 0.3,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.9,
-     "tmin": 18.9,
+     "tmax": 28.0,
+     "tmin": 18.8,
      "uv_max": 10.45,
-     "apparent_max": 30.7
+     "apparent_max": 30.6
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.2,
-     "tmin": 18.1,
-     "uv_max": 10.55,
-     "apparent_max": 32.0
+     "tmax": 28.4,
+     "tmin": 18.5,
+     "uv_max": 10.5,
+     "apparent_max": 31.1
     },
     {
      "date": "2026-12-12",
-     "tmax": 28.3,
-     "tmin": 18.8,
-     "uv_max": 10.5,
-     "apparent_max": 30.8
+     "tmax": 27.4,
+     "tmin": 18.2,
+     "uv_max": 10.0,
+     "apparent_max": 29.9
     },
     {
      "date": "2026-12-13",
      "tmax": 28.0,
-     "tmin": 18.3,
-     "uv_max": 10.15,
-     "apparent_max": 30.1
+     "tmin": 19.0,
+     "uv_max": 10.4,
+     "apparent_max": 30.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 27.5,
+     "tmax": 28.0,
      "tmin": 18.6,
-     "uv_max": 10.5,
-     "apparent_max": 30.3
+     "uv_max": 10.45,
+     "apparent_max": 29.6
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.3,
-     "tmin": 19.0,
+     "tmax": 27.8,
+     "tmin": 18.7,
      "uv_max": 10.45,
-     "apparent_max": 29.7
+     "apparent_max": 30.4
     },
     {
      "date": "2026-12-16",
-     "tmax": 27.6,
-     "tmin": 18.2,
-     "uv_max": 10.5,
-     "apparent_max": 30.1
+     "tmax": 28.1,
+     "tmin": 18.7,
+     "uv_max": 10.45,
+     "apparent_max": 31.2
     }
    ]
   },
@@ -752,64 +752,64 @@
    "kind": "city",
    "lat": -14.0678,
    "lon": -75.7286,
-   "temp": 22.4,
-   "apparent": 25.0,
-   "humidity": 79,
+   "temp": 29.1,
+   "apparent": 31.0,
+   "humidity": 49,
    "uv": 0.0,
    "elevation": 408.0,
-   "clim_mean": 18.51,
-   "anomaly": 3.9,
-   "risk_index": 10.5,
-   "risk_level": "bajo",
+   "clim_mean": 24.97,
+   "anomaly": 4.1,
+   "risk_index": 29.4,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 34.4,
-     "tmin": 20.7,
+     "tmax": 35.2,
+     "tmin": 21.2,
      "uv_max": 10.1,
-     "apparent_max": 37.3
+     "apparent_max": 37.1
     },
     {
      "date": "2026-12-11",
-     "tmax": 32.6,
-     "tmin": 22.4,
+     "tmax": 32.8,
+     "tmin": 21.7,
      "uv_max": 10.05,
-     "apparent_max": 34.4
+     "apparent_max": 35.1
     },
     {
      "date": "2026-12-12",
-     "tmax": 34.7,
-     "tmin": 19.9,
-     "uv_max": 9.6,
-     "apparent_max": 38.2
+     "tmax": 36.1,
+     "tmin": 20.3,
+     "uv_max": 10.1,
+     "apparent_max": 38.9
     },
     {
      "date": "2026-12-13",
-     "tmax": 35.0,
-     "tmin": 21.7,
-     "uv_max": 10.05,
-     "apparent_max": 37.5
+     "tmax": 34.8,
+     "tmin": 22.0,
+     "uv_max": 10.1,
+     "apparent_max": 37.6
     },
     {
      "date": "2026-12-14",
-     "tmax": 34.8,
-     "tmin": 20.1,
+     "tmax": 35.2,
+     "tmin": 20.4,
      "uv_max": 10.05,
-     "apparent_max": 38.0
+     "apparent_max": 38.7
     },
     {
      "date": "2026-12-15",
-     "tmax": 34.3,
-     "tmin": 19.9,
+     "tmax": 34.0,
+     "tmin": 20.5,
      "uv_max": 10.05,
-     "apparent_max": 37.5
+     "apparent_max": 36.6
     },
     {
      "date": "2026-12-16",
-     "tmax": 34.6,
+     "tmax": 35.8,
      "tmin": 20.1,
-     "uv_max": 10.05,
-     "apparent_max": 36.4
+     "uv_max": 10.0,
+     "apparent_max": 38.5
     }
    ]
   },
@@ -819,64 +819,64 @@
    "kind": "city",
    "lat": -6.489,
    "lon": -76.373,
-   "temp": 22.6,
-   "apparent": 27.1,
-   "humidity": 97,
+   "temp": 26.6,
+   "apparent": 30.6,
+   "humidity": 75,
    "uv": 0.0,
    "elevation": 293.0,
-   "clim_mean": 22.38,
-   "anomaly": 0.2,
-   "risk_index": 21.1,
-   "risk_level": "bajo",
+   "clim_mean": 26.08,
+   "anomaly": 0.5,
+   "risk_index": 34.5,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 31.7,
-     "tmin": 22.5,
-     "uv_max": 9.25,
-     "apparent_max": 37.7
+     "tmax": 31.9,
+     "tmin": 23.0,
+     "uv_max": 8.8,
+     "apparent_max": 36.9
     },
     {
      "date": "2026-12-11",
-     "tmax": 31.7,
-     "tmin": 22.5,
-     "uv_max": 8.4,
-     "apparent_max": 36.9
+     "tmax": 30.8,
+     "tmin": 22.9,
+     "uv_max": 8.7,
+     "apparent_max": 35.9
     },
     {
      "date": "2026-12-12",
      "tmax": 31.4,
-     "tmin": 23.7,
-     "uv_max": 9.25,
-     "apparent_max": 37.6
+     "tmin": 24.3,
+     "uv_max": 8.35,
+     "apparent_max": 37.1
     },
     {
      "date": "2026-12-13",
-     "tmax": 31.3,
-     "tmin": 22.6,
-     "uv_max": 8.65,
+     "tmax": 30.9,
+     "tmin": 22.9,
+     "uv_max": 9.2,
      "apparent_max": 36.4
     },
     {
      "date": "2026-12-14",
-     "tmax": 32.6,
-     "tmin": 22.5,
-     "uv_max": 8.75,
-     "apparent_max": 37.9
+     "tmax": 33.1,
+     "tmin": 22.8,
+     "uv_max": 8.4,
+     "apparent_max": 39.2
     },
     {
      "date": "2026-12-15",
-     "tmax": 32.0,
-     "tmin": 23.7,
-     "uv_max": 9.3,
-     "apparent_max": 36.5
+     "tmax": 32.9,
+     "tmin": 23.2,
+     "uv_max": 8.05,
+     "apparent_max": 37.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 32.2,
-     "tmin": 23.2,
-     "uv_max": 8.6,
-     "apparent_max": 38.0
+     "tmax": 32.3,
+     "tmin": 22.5,
+     "uv_max": 3.3,
+     "apparent_max": 37.6
     }
    ]
   },
@@ -886,64 +886,64 @@
    "kind": "city",
    "lat": -7.1638,
    "lon": -78.5003,
-   "temp": 12.2,
-   "apparent": 12.6,
-   "humidity": 97,
+   "temp": 14.5,
+   "apparent": 14.9,
+   "humidity": 88,
    "uv": 0.0,
    "elevation": 2685.0,
-   "clim_mean": 10.57,
-   "anomaly": 1.6,
+   "clim_mean": 13.78,
+   "anomaly": 0.7,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 21.9,
-     "tmin": 9.8,
-     "uv_max": 9.85,
-     "apparent_max": 23.6
+     "tmax": 22.2,
+     "tmin": 10.5,
+     "uv_max": 9.95,
+     "apparent_max": 23.0
     },
     {
      "date": "2026-12-11",
-     "tmax": 19.6,
-     "tmin": 11.3,
-     "uv_max": 9.2,
-     "apparent_max": 19.7
+     "tmax": 20.1,
+     "tmin": 10.8,
+     "uv_max": 10.15,
+     "apparent_max": 20.6
     },
     {
      "date": "2026-12-12",
-     "tmax": 22.9,
-     "tmin": 8.7,
+     "tmax": 22.5,
+     "tmin": 9.8,
      "uv_max": 9.95,
-     "apparent_max": 24.8
+     "apparent_max": 24.4
     },
     {
      "date": "2026-12-13",
-     "tmax": 23.5,
-     "tmin": 9.3,
-     "uv_max": 9.05,
-     "apparent_max": 24.1
+     "tmax": 22.9,
+     "tmin": 9.4,
+     "uv_max": 9.2,
+     "apparent_max": 24.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 24.2,
-     "tmin": 9.6,
-     "uv_max": 9.8,
-     "apparent_max": 25.6
+     "tmax": 24.7,
+     "tmin": 9.8,
+     "uv_max": 10.25,
+     "apparent_max": 25.5
     },
     {
      "date": "2026-12-15",
-     "tmax": 22.4,
-     "tmin": 10.2,
-     "uv_max": 9.6,
-     "apparent_max": 21.1
+     "tmax": 21.9,
+     "tmin": 11.0,
+     "uv_max": 8.9,
+     "apparent_max": 21.3
     },
     {
      "date": "2026-12-16",
-     "tmax": 22.3,
-     "tmin": 10.7,
-     "uv_max": 8.05,
-     "apparent_max": 19.5
+     "tmax": 22.7,
+     "tmin": 9.6,
+     "uv_max": 8.3,
+     "apparent_max": 19.8
     }
    ]
   },
@@ -953,64 +953,64 @@
    "kind": "city",
    "lat": -13.1588,
    "lon": -74.2239,
-   "temp": 14.4,
-   "apparent": 13.7,
-   "humidity": 65,
+   "temp": 22.3,
+   "apparent": 21.0,
+   "humidity": 35,
    "uv": 0.0,
    "elevation": 2745.0,
-   "clim_mean": 14.08,
-   "anomaly": 0.3,
+   "clim_mean": 18.8,
+   "anomaly": 3.5,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.1,
-     "tmin": 13.2,
-     "uv_max": 10.75,
-     "apparent_max": 28.2
+     "tmax": 28.5,
+     "tmin": 13.0,
+     "uv_max": 10.8,
+     "apparent_max": 28.8
     },
     {
      "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 13.2,
+     "tmax": 27.6,
+     "tmin": 13.8,
      "uv_max": 10.65,
-     "apparent_max": 28.2
+     "apparent_max": 28.8
     },
     {
      "date": "2026-12-12",
-     "tmax": 27.0,
-     "tmin": 13.1,
-     "uv_max": 10.3,
-     "apparent_max": 27.5
+     "tmax": 27.7,
+     "tmin": 14.0,
+     "uv_max": 10.65,
+     "apparent_max": 28.6
     },
     {
      "date": "2026-12-13",
-     "tmax": 26.7,
-     "tmin": 13.5,
-     "uv_max": 9.6,
-     "apparent_max": 26.9
+     "tmax": 26.8,
+     "tmin": 12.8,
+     "uv_max": 9.55,
+     "apparent_max": 28.2
     },
     {
      "date": "2026-12-14",
      "tmax": 27.2,
-     "tmin": 13.0,
-     "uv_max": 10.75,
-     "apparent_max": 26.9
+     "tmin": 12.4,
+     "uv_max": 10.7,
+     "apparent_max": 28.4
     },
     {
      "date": "2026-12-15",
-     "tmax": 26.7,
-     "tmin": 10.5,
-     "uv_max": 10.8,
-     "apparent_max": 26.6
+     "tmax": 26.8,
+     "tmin": 10.8,
+     "uv_max": 10.1,
+     "apparent_max": 26.3
     },
     {
      "date": "2026-12-16",
-     "tmax": 26.6,
-     "tmin": 14.1,
-     "uv_max": 10.1,
-     "apparent_max": 27.5
+     "tmax": 28.5,
+     "tmin": 13.5,
+     "uv_max": 9.35,
+     "apparent_max": 29.0
     }
    ]
   },
@@ -1020,64 +1020,64 @@
    "kind": "city",
    "lat": -9.5278,
    "lon": -77.5278,
-   "temp": 10.9,
-   "apparent": 10.4,
-   "humidity": 90,
+   "temp": 15.5,
+   "apparent": 15.6,
+   "humidity": 80,
    "uv": 0.0,
    "elevation": 3055.0,
-   "clim_mean": 10.5,
-   "anomaly": 0.4,
+   "clim_mean": 14.31,
+   "anomaly": 1.2,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 23.7,
-     "tmin": 8.9,
-     "uv_max": 10.75,
-     "apparent_max": 26.3
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 22.7,
-     "tmin": 9.5,
-     "uv_max": 8.45,
-     "apparent_max": 25.9
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 23.7,
-     "tmin": 7.9,
-     "uv_max": 9.55,
-     "apparent_max": 25.6
-    },
-    {
-     "date": "2026-12-13",
-     "tmax": 23.6,
-     "tmin": 9.2,
-     "uv_max": 9.6,
-     "apparent_max": 25.9
-    },
-    {
-     "date": "2026-12-14",
-     "tmax": 24.6,
-     "tmin": 7.7,
-     "uv_max": 8.75,
+     "tmax": 24.0,
+     "tmin": 8.6,
+     "uv_max": 10.3,
      "apparent_max": 26.4
     },
     {
+     "date": "2026-12-11",
+     "tmax": 21.9,
+     "tmin": 9.0,
+     "uv_max": 9.55,
+     "apparent_max": 23.5
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 23.6,
+     "tmin": 8.0,
+     "uv_max": 9.45,
+     "apparent_max": 25.9
+    },
+    {
+     "date": "2026-12-13",
+     "tmax": 23.9,
+     "tmin": 10.3,
+     "uv_max": 9.15,
+     "apparent_max": 26.2
+    },
+    {
+     "date": "2026-12-14",
+     "tmax": 23.9,
+     "tmin": 9.0,
+     "uv_max": 9.25,
+     "apparent_max": 25.7
+    },
+    {
      "date": "2026-12-15",
-     "tmax": 24.5,
-     "tmin": 9.5,
-     "uv_max": 8.35,
-     "apparent_max": 24.3
+     "tmax": 23.0,
+     "tmin": 9.4,
+     "uv_max": 9.0,
+     "apparent_max": 24.0
     },
     {
      "date": "2026-12-16",
-     "tmax": 22.1,
-     "tmin": 10.2,
-     "uv_max": 9.2,
-     "apparent_max": 20.8
+     "tmax": 22.9,
+     "tmin": 9.7,
+     "uv_max": 6.4,
+     "apparent_max": 24.8
     }
    ]
   },
@@ -1087,64 +1087,64 @@
    "kind": "city",
    "lat": -3.5669,
    "lon": -80.4515,
-   "temp": 25.1,
-   "apparent": 31.0,
-   "humidity": 98,
+   "temp": 26.4,
+   "apparent": 32.6,
+   "humidity": 91,
    "uv": 0.0,
    "elevation": 26.0,
-   "clim_mean": 22.87,
-   "anomaly": 2.2,
-   "risk_index": 40.1,
+   "clim_mean": 24.29,
+   "anomaly": 2.1,
+   "risk_index": 46.8,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
      "tmax": 29.1,
-     "tmin": 24.9,
-     "uv_max": 9.0,
-     "apparent_max": 35.6
+     "tmin": 24.7,
+     "uv_max": 8.95,
+     "apparent_max": 35.3
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.3,
-     "tmin": 25.1,
-     "uv_max": 8.05,
-     "apparent_max": 35.0
+     "tmax": 29.1,
+     "tmin": 24.1,
+     "uv_max": 8.6,
+     "apparent_max": 35.4
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.1,
-     "tmin": 24.1,
+     "tmax": 29.2,
+     "tmin": 24.7,
      "uv_max": 9.0,
-     "apparent_max": 35.7
+     "apparent_max": 35.9
     },
     {
      "date": "2026-12-13",
-     "tmax": 29.9,
-     "tmin": 24.3,
-     "uv_max": 8.1,
-     "apparent_max": 37.0
+     "tmax": 29.8,
+     "tmin": 25.1,
+     "uv_max": 8.75,
+     "apparent_max": 36.6
     },
     {
      "date": "2026-12-14",
-     "tmax": 30.1,
-     "tmin": 24.3,
-     "uv_max": 8.95,
-     "apparent_max": 37.0
+     "tmax": 30.5,
+     "tmin": 24.7,
+     "uv_max": 8.75,
+     "apparent_max": 37.4
     },
     {
      "date": "2026-12-15",
-     "tmax": 30.4,
-     "tmin": 24.6,
-     "uv_max": 8.6,
-     "apparent_max": 36.8
+     "tmax": 30.0,
+     "tmin": 24.8,
+     "uv_max": 9.05,
+     "apparent_max": 36.5
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.4,
-     "tmin": 24.1,
-     "uv_max": 8.8,
-     "apparent_max": 34.7
+     "tmax": 29.5,
+     "tmin": 24.8,
+     "uv_max": 8.3,
+     "apparent_max": 34.1
     }
    ]
   },
@@ -1154,64 +1154,64 @@
    "kind": "city",
    "lat": -12.5933,
    "lon": -69.1891,
-   "temp": 25.0,
-   "apparent": 29.4,
-   "humidity": 89,
+   "temp": 26.8,
+   "apparent": 31.3,
+   "humidity": 84,
    "uv": 0.0,
    "elevation": 202.0,
-   "clim_mean": 23.88,
-   "anomaly": 1.1,
-   "risk_index": 32.1,
+   "clim_mean": 26.04,
+   "anomaly": 0.8,
+   "risk_index": 39.9,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 32.9,
-     "tmin": 24.4,
-     "uv_max": 8.0,
-     "apparent_max": 38.0
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 32.2,
-     "tmin": 23.7,
-     "uv_max": 9.35,
+     "tmax": 32.1,
+     "tmin": 24.1,
+     "uv_max": 9.2,
      "apparent_max": 37.7
     },
     {
-     "date": "2026-12-12",
-     "tmax": 31.1,
-     "tmin": 23.6,
+     "date": "2026-12-11",
+     "tmax": 33.0,
+     "tmin": 23.9,
      "uv_max": 8.45,
-     "apparent_max": 38.1
+     "apparent_max": 37.6
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 33.3,
+     "tmin": 23.3,
+     "uv_max": 9.05,
+     "apparent_max": 39.5
     },
     {
      "date": "2026-12-13",
-     "tmax": 32.4,
-     "tmin": 23.3,
-     "uv_max": 8.55,
-     "apparent_max": 37.8
+     "tmax": 32.0,
+     "tmin": 22.7,
+     "uv_max": 7.75,
+     "apparent_max": 36.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 32.1,
-     "tmin": 23.0,
-     "uv_max": 9.5,
-     "apparent_max": 37.2
+     "tmax": 33.3,
+     "tmin": 24.5,
+     "uv_max": 7.95,
+     "apparent_max": 37.7
     },
     {
      "date": "2026-12-15",
-     "tmax": 32.9,
-     "tmin": 23.1,
-     "uv_max": 6.6,
-     "apparent_max": 37.4
+     "tmax": 30.6,
+     "tmin": 22.9,
+     "uv_max": 8.75,
+     "apparent_max": 35.3
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.6,
-     "tmin": 23.0,
-     "uv_max": 9.0,
-     "apparent_max": 33.2
+     "tmax": 31.6,
+     "tmin": 23.2,
+     "uv_max": 8.1,
+     "apparent_max": 38.1
     }
    ]
   },
@@ -1221,64 +1221,64 @@
    "kind": "city",
    "lat": -9.0745,
    "lon": -78.5936,
-   "temp": 25.8,
-   "apparent": 29.7,
-   "humidity": 84,
+   "temp": 28.1,
+   "apparent": 31.6,
+   "humidity": 73,
    "uv": 0.0,
    "elevation": 8.0,
-   "clim_mean": 18.27,
-   "anomaly": 7.5,
-   "risk_index": 32.5,
+   "clim_mean": 20.94,
+   "anomaly": 7.2,
+   "risk_index": 38.2,
    "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 32.2,
+     "tmax": 32.5,
      "tmin": 25.6,
-     "uv_max": 8.6,
-     "apparent_max": 36.8
+     "uv_max": 9.3,
+     "apparent_max": 36.9
     },
     {
      "date": "2026-12-11",
-     "tmax": 32.7,
+     "tmax": 32.9,
      "tmin": 25.5,
-     "uv_max": 8.95,
-     "apparent_max": 37.0
+     "uv_max": 8.75,
+     "apparent_max": 37.4
     },
     {
      "date": "2026-12-12",
-     "tmax": 31.3,
-     "tmin": 25.6,
-     "uv_max": 8.85,
-     "apparent_max": 34.9
+     "tmax": 31.9,
+     "tmin": 25.9,
+     "uv_max": 9.1,
+     "apparent_max": 35.7
     },
     {
      "date": "2026-12-13",
-     "tmax": 31.8,
-     "tmin": 25.8,
-     "uv_max": 7.7,
-     "apparent_max": 35.1
+     "tmax": 32.1,
+     "tmin": 26.0,
+     "uv_max": 9.2,
+     "apparent_max": 35.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 32.3,
+     "tmax": 32.1,
      "tmin": 25.4,
-     "uv_max": 9.65,
-     "apparent_max": 36.6
+     "uv_max": 9.35,
+     "apparent_max": 35.3
     },
     {
      "date": "2026-12-15",
-     "tmax": 32.0,
-     "tmin": 25.6,
-     "uv_max": 9.35,
-     "apparent_max": 36.0
+     "tmax": 32.3,
+     "tmin": 25.7,
+     "uv_max": 7.6,
+     "apparent_max": 36.4
     },
     {
      "date": "2026-12-16",
-     "tmax": 32.7,
-     "tmin": 25.8,
-     "uv_max": 7.7,
-     "apparent_max": 36.7
+     "tmax": 31.8,
+     "tmin": 25.9,
+     "uv_max": 7.85,
+     "apparent_max": 35.2
     }
    ]
   },
@@ -1288,64 +1288,64 @@
    "kind": "city",
    "lat": -9.9306,
    "lon": -76.2422,
-   "temp": 17.8,
-   "apparent": 19.8,
-   "humidity": 90,
+   "temp": 21.3,
+   "apparent": 23.0,
+   "humidity": 76,
    "uv": 0.0,
    "elevation": 1903.0,
-   "clim_mean": 17.37,
+   "clim_mean": 20.87,
    "anomaly": 0.4,
-   "risk_index": 0.0,
+   "risk_index": 3.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.4,
-     "tmin": 15.4,
+     "tmax": 27.1,
+     "tmin": 16.6,
      "uv_max": 10.4,
-     "apparent_max": 30.6
+     "apparent_max": 29.6
     },
     {
      "date": "2026-12-11",
-     "tmax": 27.5,
-     "tmin": 17.4,
-     "uv_max": 10.1,
-     "apparent_max": 30.4
+     "tmax": 26.4,
+     "tmin": 16.8,
+     "uv_max": 10.4,
+     "apparent_max": 29.9
     },
     {
      "date": "2026-12-12",
-     "tmax": 26.0,
-     "tmin": 15.3,
-     "uv_max": 10.4,
-     "apparent_max": 29.8
+     "tmax": 27.3,
+     "tmin": 17.1,
+     "uv_max": 10.35,
+     "apparent_max": 30.1
     },
     {
      "date": "2026-12-13",
-     "tmax": 26.7,
-     "tmin": 15.6,
-     "uv_max": 10.4,
-     "apparent_max": 28.8
-    },
-    {
-     "date": "2026-12-14",
-     "tmax": 26.7,
-     "tmin": 14.5,
-     "uv_max": 9.9,
-     "apparent_max": 28.7
-    },
-    {
-     "date": "2026-12-15",
      "tmax": 26.5,
-     "tmin": 17.3,
-     "uv_max": 9.75,
+     "tmin": 16.7,
+     "uv_max": 9.45,
      "apparent_max": 28.3
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-14",
      "tmax": 27.2,
-     "tmin": 17.9,
-     "uv_max": 10.3,
-     "apparent_max": 29.9
+     "tmin": 15.0,
+     "uv_max": 7.35,
+     "apparent_max": 30.0
+    },
+    {
+     "date": "2026-12-15",
+     "tmax": 25.4,
+     "tmin": 17.7,
+     "uv_max": 10.35,
+     "apparent_max": 27.3
+    },
+    {
+     "date": "2026-12-16",
+     "tmax": 27.4,
+     "tmin": 15.4,
+     "uv_max": 10.25,
+     "apparent_max": 30.5
     }
    ]
   },
@@ -1355,64 +1355,64 @@
    "kind": "city",
    "lat": -17.1934,
    "lon": -70.9357,
-   "temp": 16.7,
-   "apparent": 18.3,
-   "humidity": 97,
+   "temp": 19.7,
+   "apparent": 20.8,
+   "humidity": 80,
    "uv": 0.0,
    "elevation": 1406.0,
-   "clim_mean": 17.08,
-   "anomaly": -0.4,
+   "clim_mean": 19.36,
+   "anomaly": 0.3,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.9,
-     "tmin": 16.2,
+     "tmax": 28.3,
+     "tmin": 15.7,
      "uv_max": 10.7,
-     "apparent_max": 29.3
+     "apparent_max": 28.8
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.1,
-     "tmin": 16.8,
-     "uv_max": 10.8,
-     "apparent_max": 30.5
+     "tmax": 28.5,
+     "tmin": 16.5,
+     "uv_max": 10.75,
+     "apparent_max": 30.4
     },
     {
      "date": "2026-12-12",
      "tmax": 28.6,
      "tmin": 16.3,
-     "uv_max": 10.75,
-     "apparent_max": 29.8
+     "uv_max": 9.8,
+     "apparent_max": 30.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 27.4,
-     "tmin": 16.0,
-     "uv_max": 10.4,
-     "apparent_max": 28.8
+     "tmax": 27.5,
+     "tmin": 15.9,
+     "uv_max": 10.75,
+     "apparent_max": 29.1
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.4,
-     "tmin": 15.9,
-     "uv_max": 10.75,
-     "apparent_max": 29.6
+     "tmax": 28.9,
+     "tmin": 16.7,
+     "uv_max": 10.7,
+     "apparent_max": 30.1
     },
     {
      "date": "2026-12-15",
-     "tmax": 30.4,
-     "tmin": 16.9,
-     "uv_max": 10.7,
-     "apparent_max": 29.6
+     "tmax": 29.6,
+     "tmin": 16.6,
+     "uv_max": 10.65,
+     "apparent_max": 29.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.3,
-     "tmin": 17.5,
-     "uv_max": 10.75,
-     "apparent_max": 30.3
+     "tmax": 30.0,
+     "tmin": 16.8,
+     "uv_max": 10.7,
+     "apparent_max": 30.7
     }
    ]
   },
@@ -1422,64 +1422,64 @@
    "kind": "city",
    "lat": -15.4997,
    "lon": -70.1333,
-   "temp": 5.4,
-   "apparent": 1.6,
-   "humidity": 54,
+   "temp": 12.4,
+   "apparent": 10.1,
+   "humidity": 47,
    "uv": 0.0,
    "elevation": 3828.0,
-   "clim_mean": 6.17,
-   "anomaly": -0.8,
+   "clim_mean": 11.42,
+   "anomaly": 1.0,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 19.9,
-     "tmin": 1.8,
+     "tmax": 19.7,
+     "tmin": 1.6,
      "uv_max": 11.15,
-     "apparent_max": 19.7
+     "apparent_max": 19.9
     },
     {
      "date": "2026-12-11",
-     "tmax": 19.7,
-     "tmin": 2.1,
-     "uv_max": 11.15,
-     "apparent_max": 20.1
+     "tmax": 20.2,
+     "tmin": 2.9,
+     "uv_max": 11.2,
+     "apparent_max": 20.4
     },
     {
      "date": "2026-12-12",
-     "tmax": 20.2,
-     "tmin": 3.6,
+     "tmax": 20.3,
+     "tmin": 1.9,
      "uv_max": 11.2,
-     "apparent_max": 20.7
+     "apparent_max": 20.4
     },
     {
      "date": "2026-12-13",
-     "tmax": 19.5,
-     "tmin": 2.8,
-     "uv_max": 9.15,
-     "apparent_max": 19.7
+     "tmax": 20.4,
+     "tmin": 3.2,
+     "uv_max": 10.95,
+     "apparent_max": 20.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 19.7,
-     "tmin": 1.9,
-     "uv_max": 10.7,
-     "apparent_max": 19.4
+     "tmax": 19.8,
+     "tmin": 2.3,
+     "uv_max": 10.6,
+     "apparent_max": 19.9
     },
     {
      "date": "2026-12-15",
      "tmax": 19.5,
-     "tmin": 0.8,
-     "uv_max": 11.5,
-     "apparent_max": 18.8
+     "tmin": 0.9,
+     "uv_max": 11.0,
+     "apparent_max": 19.5
     },
     {
      "date": "2026-12-16",
-     "tmax": 19.1,
-     "tmin": 4.0,
-     "uv_max": 11.2,
-     "apparent_max": 18.3
+     "tmax": 18.6,
+     "tmin": 4.5,
+     "uv_max": 10.25,
+     "apparent_max": 19.0
     }
    ]
   },
@@ -1489,64 +1489,64 @@
    "kind": "city",
    "lat": -13.6339,
    "lon": -72.8814,
-   "temp": 12.3,
-   "apparent": 11.9,
-   "humidity": 98,
+   "temp": 18.8,
+   "apparent": 19.2,
+   "humidity": 70,
    "uv": 0.0,
    "elevation": 2420.0,
-   "clim_mean": 14.77,
-   "anomaly": -2.5,
+   "clim_mean": 18.75,
+   "anomaly": 0.1,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.4,
-     "tmin": 12.3,
+     "tmax": 27.5,
+     "tmin": 13.0,
      "uv_max": 10.75,
-     "apparent_max": 30.0
+     "apparent_max": 29.6
     },
     {
      "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 13.7,
-     "uv_max": 10.15,
-     "apparent_max": 29.9
+     "tmax": 26.5,
+     "tmin": 14.5,
+     "uv_max": 10.75,
+     "apparent_max": 28.8
     },
     {
      "date": "2026-12-12",
-     "tmax": 25.9,
-     "tmin": 13.9,
+     "tmax": 26.7,
+     "tmin": 11.6,
      "uv_max": 10.35,
-     "apparent_max": 28.5
+     "apparent_max": 29.0
     },
     {
      "date": "2026-12-13",
-     "tmax": 25.5,
-     "tmin": 13.2,
-     "uv_max": 10.6,
-     "apparent_max": 27.5
+     "tmax": 25.4,
+     "tmin": 12.9,
+     "uv_max": 10.15,
+     "apparent_max": 28.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 25.8,
-     "tmin": 11.5,
-     "uv_max": 10.65,
-     "apparent_max": 27.7
+     "tmax": 26.1,
+     "tmin": 12.5,
+     "uv_max": 10.75,
+     "apparent_max": 27.2
     },
     {
      "date": "2026-12-15",
-     "tmax": 26.0,
-     "tmin": 12.8,
-     "uv_max": 10.8,
+     "tmax": 26.1,
+     "tmin": 13.1,
+     "uv_max": 10.6,
      "apparent_max": 27.6
     },
     {
      "date": "2026-12-16",
-     "tmax": 26.1,
-     "tmin": 14.2,
-     "uv_max": 10.7,
-     "apparent_max": 28.4
+     "tmax": 27.1,
+     "tmin": 14.5,
+     "uv_max": 10.25,
+     "apparent_max": 30.5
     }
    ]
   },
@@ -1556,64 +1556,64 @@
    "kind": "city",
    "lat": -6.0342,
    "lon": -76.9714,
-   "temp": 19.5,
-   "apparent": 22.7,
-   "humidity": 97,
+   "temp": 23.8,
+   "apparent": 26.5,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 877.0,
-   "clim_mean": 19.16,
-   "anomaly": 0.3,
-   "risk_index": 2.1,
+   "clim_mean": 22.43,
+   "anomaly": 1.4,
+   "risk_index": 17.2,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.6,
-     "tmin": 19.5,
+     "tmax": 29.2,
+     "tmin": 19.8,
      "uv_max": 9.4,
-     "apparent_max": 33.3
+     "apparent_max": 32.6
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.5,
-     "tmin": 19.8,
-     "uv_max": 8.95,
-     "apparent_max": 33.4
+     "tmax": 28.6,
+     "tmin": 19.6,
+     "uv_max": 8.55,
+     "apparent_max": 32.6
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.8,
-     "tmin": 19.1,
+     "tmax": 29.7,
+     "tmin": 20.2,
      "uv_max": 9.35,
-     "apparent_max": 35.4
+     "apparent_max": 33.8
     },
     {
      "date": "2026-12-13",
-     "tmax": 30.4,
-     "tmin": 19.9,
+     "tmax": 28.2,
+     "tmin": 20.0,
      "uv_max": 9.4,
-     "apparent_max": 34.7
+     "apparent_max": 33.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 30.1,
-     "tmin": 20.0,
-     "uv_max": 9.35,
-     "apparent_max": 34.5
+     "tmax": 30.6,
+     "tmin": 19.6,
+     "uv_max": 9.4,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-15",
-     "tmax": 29.1,
-     "tmin": 20.0,
-     "uv_max": 9.35,
-     "apparent_max": 31.2
+     "tmax": 28.3,
+     "tmin": 19.9,
+     "uv_max": 9.4,
+     "apparent_max": 31.4
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.4,
-     "tmin": 19.5,
-     "uv_max": 9.3,
-     "apparent_max": 34.7
+     "tmax": 30.1,
+     "tmin": 20.3,
+     "uv_max": 8.2,
+     "apparent_max": 29.9
     }
    ]
   },
@@ -1623,64 +1623,64 @@
    "kind": "city",
    "lat": -6.2317,
    "lon": -77.869,
-   "temp": 13.7,
-   "apparent": 14.6,
-   "humidity": 97,
+   "temp": 16.9,
+   "apparent": 18.5,
+   "humidity": 91,
    "uv": 0.0,
    "elevation": 2361.0,
-   "clim_mean": 12.72,
-   "anomaly": 1.0,
+   "clim_mean": 17.4,
+   "anomaly": -0.5,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 23.2,
-     "tmin": 12.3,
-     "uv_max": 8.95,
-     "apparent_max": 25.3
+     "tmax": 22.5,
+     "tmin": 13.0,
+     "uv_max": 8.9,
+     "apparent_max": 25.7
     },
     {
      "date": "2026-12-11",
-     "tmax": 22.8,
-     "tmin": 12.4,
-     "uv_max": 8.7,
-     "apparent_max": 24.3
+     "tmax": 21.6,
+     "tmin": 11.9,
+     "uv_max": 8.5,
+     "apparent_max": 23.4
     },
     {
      "date": "2026-12-12",
-     "tmax": 23.9,
-     "tmin": 11.4,
-     "uv_max": 6.85,
-     "apparent_max": 25.5
+     "tmax": 23.5,
+     "tmin": 10.6,
+     "uv_max": 8.35,
+     "apparent_max": 25.0
     },
     {
      "date": "2026-12-13",
-     "tmax": 23.4,
-     "tmin": 12.4,
-     "uv_max": 8.5,
-     "apparent_max": 24.6
+     "tmax": 23.1,
+     "tmin": 13.4,
+     "uv_max": 8.05,
+     "apparent_max": 24.9
     },
     {
      "date": "2026-12-14",
-     "tmax": 23.5,
-     "tmin": 11.9,
-     "uv_max": 8.7,
-     "apparent_max": 25.2
+     "tmax": 24.7,
+     "tmin": 12.8,
+     "uv_max": 9.95,
+     "apparent_max": 26.1
     },
     {
      "date": "2026-12-15",
-     "tmax": 23.5,
-     "tmin": 12.8,
-     "uv_max": 6.3,
-     "apparent_max": 23.7
+     "tmax": 23.9,
+     "tmin": 13.2,
+     "uv_max": 7.7,
+     "apparent_max": 23.2
     },
     {
      "date": "2026-12-16",
-     "tmax": 24.1,
-     "tmin": 14.0,
-     "uv_max": 7.6,
-     "apparent_max": 24.9
+     "tmax": 22.6,
+     "tmin": 11.7,
+     "uv_max": 6.8,
+     "apparent_max": 20.7
     }
    ]
   },
@@ -1690,64 +1690,64 @@
    "kind": "city",
    "lat": -12.7867,
    "lon": -74.9764,
-   "temp": 6.5,
-   "apparent": 5.1,
-   "humidity": 86,
+   "temp": 11.9,
+   "apparent": 11.1,
+   "humidity": 72,
    "uv": 0.0,
    "elevation": 3673.0,
-   "clim_mean": 6.29,
-   "anomaly": 0.2,
+   "clim_mean": 10.67,
+   "anomaly": 1.2,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 17.8,
-     "tmin": 4.9,
+     "tmax": 18.0,
+     "tmin": 5.7,
      "uv_max": 11.1,
-     "apparent_max": 19.7
+     "apparent_max": 19.8
     },
     {
      "date": "2026-12-11",
-     "tmax": 17.9,
-     "tmin": 2.3,
-     "uv_max": 10.7,
-     "apparent_max": 19.7
+     "tmax": 18.2,
+     "tmin": 5.6,
+     "uv_max": 10.8,
+     "apparent_max": 19.5
     },
     {
      "date": "2026-12-12",
-     "tmax": 17.3,
-     "tmin": 5.1,
-     "uv_max": 11.0,
-     "apparent_max": 19.0
+     "tmax": 17.6,
+     "tmin": 5.0,
+     "uv_max": 11.05,
+     "apparent_max": 19.4
     },
     {
      "date": "2026-12-13",
-     "tmax": 17.8,
-     "tmin": 5.5,
-     "uv_max": 7.5,
-     "apparent_max": 17.6
+     "tmax": 17.5,
+     "tmin": 5.0,
+     "uv_max": 9.4,
+     "apparent_max": 18.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 17.3,
-     "tmin": 3.4,
-     "uv_max": 10.85,
-     "apparent_max": 17.7
+     "tmax": 17.9,
+     "tmin": 4.6,
+     "uv_max": 9.65,
+     "apparent_max": 18.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 17.8,
-     "tmin": 2.1,
-     "uv_max": 9.35,
-     "apparent_max": 17.1
+     "tmax": 17.1,
+     "tmin": 2.2,
+     "uv_max": 10.9,
+     "apparent_max": 18.0
     },
     {
      "date": "2026-12-16",
-     "tmax": 17.6,
-     "tmin": 3.8,
-     "uv_max": 9.9,
-     "apparent_max": 17.7
+     "tmax": 17.8,
+     "tmin": 3.2,
+     "uv_max": 6.75,
+     "apparent_max": 17.8
     }
    ]
   },
@@ -1757,64 +1757,64 @@
    "kind": "city",
    "lat": -10.6864,
    "lon": -76.2623,
-   "temp": 3.7,
-   "apparent": 1.7,
-   "humidity": 98,
+   "temp": 5.7,
+   "apparent": 3.6,
+   "humidity": 90,
    "uv": 0.0,
    "elevation": 4314.0,
-   "clim_mean": 2.12,
-   "anomaly": 1.6,
+   "clim_mean": 5.59,
+   "anomaly": 0.1,
    "risk_index": 0.0,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 14.0,
-     "tmin": 3.6,
+     "tmax": 13.9,
+     "tmin": 0.9,
      "uv_max": 10.85,
-     "apparent_max": 13.6
+     "apparent_max": 13.5
     },
     {
      "date": "2026-12-11",
-     "tmax": 12.5,
-     "tmin": 3.2,
+     "tmax": 12.6,
+     "tmin": 2.4,
      "uv_max": 8.8,
-     "apparent_max": 10.0
+     "apparent_max": 11.0
     },
     {
      "date": "2026-12-12",
-     "tmax": 12.4,
-     "tmin": 2.3,
-     "uv_max": 8.65,
-     "apparent_max": 11.2
+     "tmax": 13.5,
+     "tmin": 2.2,
+     "uv_max": 8.0,
+     "apparent_max": 12.4
     },
     {
      "date": "2026-12-13",
-     "tmax": 12.4,
-     "tmin": 3.1,
-     "uv_max": 8.75,
-     "apparent_max": 11.3
+     "tmax": 13.0,
+     "tmin": 3.7,
+     "uv_max": 7.0,
+     "apparent_max": 12.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 12.8,
-     "tmin": 2.1,
-     "uv_max": 9.8,
-     "apparent_max": 11.4
+     "tmax": 12.4,
+     "tmin": 1.9,
+     "uv_max": 9.85,
+     "apparent_max": 10.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 12.0,
-     "tmin": 2.4,
-     "uv_max": 8.0,
-     "apparent_max": 9.9
+     "tmax": 11.8,
+     "tmin": 1.2,
+     "uv_max": 7.55,
+     "apparent_max": 9.1
     },
     {
      "date": "2026-12-16",
-     "tmax": 11.8,
-     "tmin": 4.2,
-     "uv_max": 9.25,
-     "apparent_max": 6.4
+     "tmax": 12.9,
+     "tmin": 1.9,
+     "uv_max": 7.3,
+     "apparent_max": 11.7
     }
    ]
   },
@@ -1824,64 +1824,64 @@
    "kind": "district",
    "lat": -12.1219,
    "lon": -77.0297,
-   "temp": 24.3,
-   "apparent": 27.4,
-   "humidity": 84,
+   "temp": 25.9,
+   "apparent": 28.6,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 86.0,
-   "clim_mean": 18.27,
-   "anomaly": 6.0,
-   "risk_index": 21.8,
-   "risk_level": "bajo",
+   "clim_mean": 19.82,
+   "anomaly": 6.1,
+   "risk_index": 26.5,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.7,
-     "tmin": 23.5,
-     "uv_max": 9.7,
-     "apparent_max": 31.7
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 27.2,
-     "tmin": 24.6,
-     "uv_max": 9.65,
-     "apparent_max": 31.4
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 27.7,
-     "tmin": 24.1,
-     "uv_max": 9.65,
+     "tmax": 27.9,
+     "tmin": 23.7,
+     "uv_max": 9.6,
      "apparent_max": 31.5
     },
     {
+     "date": "2026-12-11",
+     "tmax": 27.5,
+     "tmin": 24.7,
+     "uv_max": 9.75,
+     "apparent_max": 32.9
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 29.0,
+     "tmin": 24.4,
+     "uv_max": 9.15,
+     "apparent_max": 32.5
+    },
+    {
      "date": "2026-12-13",
-     "tmax": 27.7,
-     "tmin": 24.1,
+     "tmax": 28.0,
+     "tmin": 24.3,
      "uv_max": 9.7,
-     "apparent_max": 30.8
+     "apparent_max": 30.5
     },
     {
      "date": "2026-12-14",
-     "tmax": 27.9,
+     "tmax": 28.7,
      "tmin": 24.1,
-     "uv_max": 9.7,
-     "apparent_max": 31.0
+     "uv_max": 8.85,
+     "apparent_max": 33.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.0,
-     "tmin": 24.3,
-     "uv_max": 8.15,
-     "apparent_max": 31.6
+     "tmax": 28.2,
+     "tmin": 25.0,
+     "uv_max": 9.65,
+     "apparent_max": 32.0
     },
     {
      "date": "2026-12-16",
-     "tmax": 28.0,
-     "tmin": 24.7,
-     "uv_max": 7.25,
-     "apparent_max": 32.8
+     "tmax": 28.5,
+     "tmin": 24.4,
+     "uv_max": 6.55,
+     "apparent_max": 32.2
     }
    ]
   },
@@ -1891,64 +1891,64 @@
    "kind": "district",
    "lat": -12.0977,
    "lon": -77.0365,
-   "temp": 24.2,
-   "apparent": 27.1,
-   "humidity": 84,
+   "temp": 25.7,
+   "apparent": 28.4,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 109.0,
-   "clim_mean": 18.12,
-   "anomaly": 6.1,
-   "risk_index": 20.4,
-   "risk_level": "bajo",
+   "clim_mean": 19.67,
+   "anomaly": 6.0,
+   "risk_index": 25.6,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.5,
-     "tmin": 23.4,
-     "uv_max": 9.7,
-     "apparent_max": 31.4
+     "tmax": 27.7,
+     "tmin": 23.5,
+     "uv_max": 9.6,
+     "apparent_max": 31.3
     },
     {
      "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 24.5,
-     "uv_max": 9.65,
-     "apparent_max": 31.2
+     "tmax": 27.4,
+     "tmin": 24.6,
+     "uv_max": 9.75,
+     "apparent_max": 32.7
     },
     {
      "date": "2026-12-12",
-     "tmax": 27.5,
-     "tmin": 23.9,
-     "uv_max": 9.65,
-     "apparent_max": 31.3
+     "tmax": 28.9,
+     "tmin": 24.2,
+     "uv_max": 9.15,
+     "apparent_max": 32.3
     },
     {
      "date": "2026-12-13",
-     "tmax": 27.5,
-     "tmin": 23.9,
+     "tmax": 27.8,
+     "tmin": 24.1,
      "uv_max": 9.7,
-     "apparent_max": 30.5
+     "apparent_max": 30.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 27.8,
+     "tmax": 28.6,
      "tmin": 23.9,
-     "uv_max": 9.7,
-     "apparent_max": 30.8
+     "uv_max": 8.85,
+     "apparent_max": 32.7
     },
     {
      "date": "2026-12-15",
-     "tmax": 27.9,
-     "tmin": 24.2,
-     "uv_max": 8.15,
-     "apparent_max": 31.3
+     "tmax": 28.1,
+     "tmin": 24.9,
+     "uv_max": 9.65,
+     "apparent_max": 31.8
     },
     {
      "date": "2026-12-16",
-     "tmax": 27.8,
-     "tmin": 24.5,
-     "uv_max": 7.25,
-     "apparent_max": 32.5
+     "tmax": 28.3,
+     "tmin": 24.3,
+     "uv_max": 6.55,
+     "apparent_max": 32.0
     }
    ]
   },
@@ -1958,64 +1958,64 @@
    "kind": "district",
    "lat": -12.145,
    "lon": -76.993,
-   "temp": 23.3,
-   "apparent": 27.0,
-   "humidity": 90,
+   "temp": 25.5,
+   "apparent": 28.8,
+   "humidity": 80,
    "uv": 0.0,
    "elevation": 88.0,
-   "clim_mean": 17.73,
-   "anomaly": 5.6,
-   "risk_index": 20.6,
-   "risk_level": "bajo",
+   "clim_mean": 19.8,
+   "anomaly": 5.7,
+   "risk_index": 27.6,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.9,
-     "tmin": 22.4,
-     "uv_max": 9.7,
-     "apparent_max": 33.3
+     "tmax": 28.5,
+     "tmin": 22.7,
+     "uv_max": 9.6,
+     "apparent_max": 32.7
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.7,
-     "tmin": 24.3,
-     "uv_max": 9.65,
-     "apparent_max": 33.2
+     "tmax": 29.5,
+     "tmin": 24.2,
+     "uv_max": 9.75,
+     "apparent_max": 34.7
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.2,
-     "tmin": 23.3,
-     "uv_max": 9.65,
-     "apparent_max": 33.4
+     "tmax": 29.6,
+     "tmin": 23.7,
+     "uv_max": 9.15,
+     "apparent_max": 34.0
     },
     {
      "date": "2026-12-13",
-     "tmax": 27.8,
-     "tmin": 23.4,
+     "tmax": 27.7,
+     "tmin": 23.7,
      "uv_max": 9.7,
-     "apparent_max": 30.9
+     "apparent_max": 30.4
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.7,
-     "tmin": 23.3,
-     "uv_max": 9.7,
-     "apparent_max": 32.2
+     "tmax": 29.4,
+     "tmin": 23.5,
+     "uv_max": 8.85,
+     "apparent_max": 33.8
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.8,
-     "tmin": 23.8,
-     "uv_max": 8.15,
-     "apparent_max": 32.1
+     "tmax": 29.4,
+     "tmin": 24.3,
+     "uv_max": 9.65,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.5,
-     "tmin": 23.6,
-     "uv_max": 7.25,
-     "apparent_max": 34.4
+     "tmax": 29.7,
+     "tmin": 23.2,
+     "uv_max": 6.55,
+     "apparent_max": 34.1
     }
    ]
   },
@@ -2025,64 +2025,64 @@
    "kind": "district",
    "lat": -12.08,
    "lon": -76.905,
-   "temp": 20.8,
-   "apparent": 24.3,
-   "humidity": 97,
+   "temp": 23.5,
+   "apparent": 26.3,
+   "humidity": 83,
    "uv": 0.0,
    "elevation": 357.0,
-   "clim_mean": 16.48,
+   "clim_mean": 19.17,
    "anomaly": 4.3,
-   "risk_index": 7.5,
+   "risk_index": 16.6,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.3,
-     "tmin": 20.6,
+     "tmax": 28.9,
+     "tmin": 21.3,
      "uv_max": 9.85,
-     "apparent_max": 33.3
+     "apparent_max": 31.4
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.8,
-     "tmin": 21.5,
-     "uv_max": 9.7,
-     "apparent_max": 32.1
+     "tmax": 30.6,
+     "tmin": 21.6,
+     "uv_max": 9.9,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 30.2,
-     "tmin": 20.2,
-     "uv_max": 9.9,
-     "apparent_max": 33.8
+     "tmax": 30.6,
+     "tmin": 20.9,
+     "uv_max": 9.0,
+     "apparent_max": 34.8
     },
     {
      "date": "2026-12-13",
-     "tmax": 28.3,
-     "tmin": 20.9,
-     "uv_max": 9.55,
-     "apparent_max": 29.8
+     "tmax": 26.8,
+     "tmin": 21.4,
+     "uv_max": 9.85,
+     "apparent_max": 29.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 29.9,
+     "tmax": 30.1,
      "tmin": 20.7,
-     "uv_max": 9.8,
-     "apparent_max": 32.2
+     "uv_max": 8.75,
+     "apparent_max": 33.3
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.6,
-     "tmin": 20.9,
-     "uv_max": 8.3,
-     "apparent_max": 31.2
+     "tmax": 30.5,
+     "tmin": 21.5,
+     "uv_max": 9.75,
+     "apparent_max": 33.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.6,
-     "tmin": 20.8,
-     "uv_max": 7.0,
-     "apparent_max": 34.1
+     "tmax": 30.2,
+     "tmin": 20.9,
+     "uv_max": 5.5,
+     "apparent_max": 33.1
     }
    ]
   },
@@ -2092,64 +2092,64 @@
    "kind": "district",
    "lat": -12.0258,
    "lon": -76.919,
-   "temp": 20.8,
-   "apparent": 24.3,
-   "humidity": 97,
+   "temp": 23.5,
+   "apparent": 26.3,
+   "humidity": 83,
    "uv": 0.0,
    "elevation": 359.0,
-   "clim_mean": 16.66,
-   "anomaly": 4.1,
-   "risk_index": 7.5,
+   "clim_mean": 19.34,
+   "anomaly": 4.2,
+   "risk_index": 16.6,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.3,
-     "tmin": 20.6,
-     "uv_max": 9.85,
-     "apparent_max": 33.3
+     "tmax": 28.9,
+     "tmin": 21.3,
+     "uv_max": 9.75,
+     "apparent_max": 31.4
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.8,
-     "tmin": 21.5,
-     "uv_max": 9.75,
-     "apparent_max": 32.1
+     "tmax": 30.6,
+     "tmin": 21.6,
+     "uv_max": 9.9,
+     "apparent_max": 35.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 30.2,
-     "tmin": 20.2,
-     "uv_max": 9.9,
-     "apparent_max": 33.8
+     "tmax": 30.6,
+     "tmin": 20.9,
+     "uv_max": 9.15,
+     "apparent_max": 34.8
     },
     {
      "date": "2026-12-13",
-     "tmax": 28.3,
-     "tmin": 20.9,
-     "uv_max": 9.45,
-     "apparent_max": 29.8
+     "tmax": 26.8,
+     "tmin": 21.4,
+     "uv_max": 9.7,
+     "apparent_max": 29.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 29.9,
+     "tmax": 30.1,
      "tmin": 20.7,
-     "uv_max": 9.85,
-     "apparent_max": 32.2
+     "uv_max": 8.45,
+     "apparent_max": 33.3
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.6,
-     "tmin": 20.9,
-     "uv_max": 8.45,
-     "apparent_max": 31.2
+     "tmax": 30.5,
+     "tmin": 21.5,
+     "uv_max": 9.85,
+     "apparent_max": 33.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.6,
-     "tmin": 20.8,
-     "uv_max": 7.25,
-     "apparent_max": 34.1
+     "tmax": 30.2,
+     "tmin": 20.9,
+     "uv_max": 5.3,
+     "apparent_max": 33.1
     }
    ]
   },
@@ -2159,64 +2159,64 @@
    "kind": "district",
    "lat": -11.977,
    "lon": -77.008,
-   "temp": 23.2,
-   "apparent": 27.1,
-   "humidity": 89,
+   "temp": 25.8,
+   "apparent": 29.1,
+   "humidity": 77,
    "uv": 0.0,
    "elevation": 234.0,
-   "clim_mean": 18.23,
-   "anomaly": 5.0,
-   "risk_index": 21.0,
-   "risk_level": "bajo",
+   "clim_mean": 20.72,
+   "anomaly": 5.1,
+   "risk_index": 28.4,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.6,
-     "tmin": 22.4,
-     "uv_max": 9.85,
-     "apparent_max": 34.5
+     "tmax": 29.8,
+     "tmin": 22.6,
+     "uv_max": 9.75,
+     "apparent_max": 33.4
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.9,
-     "tmin": 23.6,
-     "uv_max": 9.75,
-     "apparent_max": 33.0
+     "tmax": 30.3,
+     "tmin": 24.0,
+     "uv_max": 9.9,
+     "apparent_max": 35.9
     },
     {
      "date": "2026-12-12",
-     "tmax": 31.1,
-     "tmin": 22.5,
-     "uv_max": 9.9,
-     "apparent_max": 35.4
+     "tmax": 31.6,
+     "tmin": 23.3,
+     "uv_max": 9.15,
+     "apparent_max": 36.1
     },
     {
      "date": "2026-12-13",
-     "tmax": 30.2,
-     "tmin": 23.6,
-     "uv_max": 9.45,
-     "apparent_max": 33.3
+     "tmax": 29.5,
+     "tmin": 23.7,
+     "uv_max": 9.7,
+     "apparent_max": 32.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 31.5,
-     "tmin": 23.3,
-     "uv_max": 9.85,
-     "apparent_max": 34.5
+     "tmax": 32.7,
+     "tmin": 23.2,
+     "uv_max": 8.45,
+     "apparent_max": 36.2
     },
     {
      "date": "2026-12-15",
-     "tmax": 31.0,
-     "tmin": 23.1,
-     "uv_max": 8.45,
-     "apparent_max": 34.4
+     "tmax": 31.4,
+     "tmin": 24.1,
+     "uv_max": 9.85,
+     "apparent_max": 35.4
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.9,
+     "tmax": 31.7,
      "tmin": 23.2,
-     "uv_max": 7.25,
-     "apparent_max": 35.7
+     "uv_max": 5.3,
+     "apparent_max": 35.2
     }
    ]
   },
@@ -2226,64 +2226,64 @@
    "kind": "district",
    "lat": -12.213,
    "lon": -76.933,
-   "temp": 22.8,
-   "apparent": 25.9,
-   "humidity": 88,
+   "temp": 24.4,
+   "apparent": 26.8,
+   "humidity": 82,
    "uv": 0.0,
    "elevation": 189.0,
-   "clim_mean": 16.48,
-   "anomaly": 6.3,
-   "risk_index": 15.1,
+   "clim_mean": 18.19,
+   "anomaly": 6.2,
+   "risk_index": 18.8,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.3,
-     "tmin": 21.8,
-     "uv_max": 9.65,
-     "apparent_max": 31.4
+     "tmax": 26.9,
+     "tmin": 22.1,
+     "uv_max": 9.15,
+     "apparent_max": 30.9
     },
     {
      "date": "2026-12-11",
-     "tmax": 27.4,
+     "tmax": 27.5,
      "tmin": 23.3,
-     "uv_max": 9.5,
-     "apparent_max": 31.1
+     "uv_max": 9.7,
+     "apparent_max": 32.0
     },
     {
      "date": "2026-12-12",
-     "tmax": 27.6,
-     "tmin": 22.8,
-     "uv_max": 9.7,
-     "apparent_max": 31.3
+     "tmax": 27.5,
+     "tmin": 23.3,
+     "uv_max": 9.35,
+     "apparent_max": 32.1
     },
     {
      "date": "2026-12-13",
-     "tmax": 26.0,
-     "tmin": 22.6,
-     "uv_max": 9.55,
-     "apparent_max": 28.7
+     "tmax": 26.3,
+     "tmin": 22.8,
+     "uv_max": 9.7,
+     "apparent_max": 28.4
     },
     {
      "date": "2026-12-14",
-     "tmax": 26.6,
-     "tmin": 22.8,
-     "uv_max": 9.65,
-     "apparent_max": 29.4
+     "tmax": 26.8,
+     "tmin": 22.9,
+     "uv_max": 8.95,
+     "apparent_max": 30.6
     },
     {
      "date": "2026-12-15",
-     "tmax": 27.2,
-     "tmin": 23.2,
-     "uv_max": 8.25,
-     "apparent_max": 30.2
+     "tmax": 27.4,
+     "tmin": 23.3,
+     "uv_max": 9.6,
+     "apparent_max": 30.8
     },
     {
      "date": "2026-12-16",
-     "tmax": 27.6,
-     "tmin": 22.8,
-     "uv_max": 7.75,
-     "apparent_max": 32.0
+     "tmax": 27.8,
+     "tmin": 22.6,
+     "uv_max": 6.95,
+     "apparent_max": 31.6
     }
    ]
   },
@@ -2293,64 +2293,64 @@
    "kind": "district",
    "lat": -12.0566,
    "lon": -77.1181,
-   "temp": 24.7,
-   "apparent": 28.0,
-   "humidity": 84,
+   "temp": 26.2,
+   "apparent": 29.2,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 26.0,
-   "clim_mean": 18.6,
-   "anomaly": 6.1,
-   "risk_index": 24.6,
-   "risk_level": "bajo",
+   "clim_mean": 20.16,
+   "anomaly": 6.0,
+   "risk_index": 29.2,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.0,
-     "tmin": 23.9,
-     "uv_max": 9.7,
-     "apparent_max": 32.3
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 27.6,
-     "tmin": 25.0,
-     "uv_max": 9.65,
-     "apparent_max": 32.0
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 28.0,
-     "tmin": 24.4,
-     "uv_max": 9.65,
+     "tmax": 28.2,
+     "tmin": 24.0,
+     "uv_max": 9.6,
      "apparent_max": 32.1
     },
     {
+     "date": "2026-12-11",
+     "tmax": 27.9,
+     "tmin": 25.1,
+     "uv_max": 9.75,
+     "apparent_max": 33.5
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 29.4,
+     "tmin": 24.7,
+     "uv_max": 9.15,
+     "apparent_max": 33.1
+    },
+    {
      "date": "2026-12-13",
-     "tmax": 28.0,
-     "tmin": 24.4,
+     "tmax": 28.3,
+     "tmin": 24.6,
      "uv_max": 9.7,
-     "apparent_max": 31.4
+     "apparent_max": 31.1
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.3,
+     "tmax": 29.1,
      "tmin": 24.4,
-     "uv_max": 9.7,
-     "apparent_max": 31.6
+     "uv_max": 8.85,
+     "apparent_max": 33.6
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.4,
-     "tmin": 24.7,
-     "uv_max": 8.15,
-     "apparent_max": 32.2
+     "tmax": 28.6,
+     "tmin": 25.4,
+     "uv_max": 9.65,
+     "apparent_max": 32.6
     },
     {
      "date": "2026-12-16",
-     "tmax": 28.3,
-     "tmin": 25.0,
-     "uv_max": 7.25,
-     "apparent_max": 33.4
+     "tmax": 28.8,
+     "tmin": 24.8,
+     "uv_max": 6.55,
+     "apparent_max": 32.8
     }
    ]
   },
@@ -2360,64 +2360,64 @@
    "kind": "district",
    "lat": -11.937,
    "lon": -77.05,
-   "temp": 24.5,
-   "apparent": 27.7,
-   "humidity": 81,
+   "temp": 26.2,
+   "apparent": 28.9,
+   "humidity": 75,
    "uv": 0.0,
    "elevation": 118.0,
-   "clim_mean": 18.08,
-   "anomaly": 6.4,
-   "risk_index": 22.8,
-   "risk_level": "bajo",
+   "clim_mean": 20.34,
+   "anomaly": 5.9,
+   "risk_index": 27.1,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.8,
-     "tmin": 23.5,
-     "uv_max": 9.9,
-     "apparent_max": 34.5
+     "tmax": 30.1,
+     "tmin": 23.6,
+     "uv_max": 9.85,
+     "apparent_max": 34.3
     },
     {
      "date": "2026-12-11",
-     "tmax": 29.5,
-     "tmin": 24.6,
-     "uv_max": 9.85,
-     "apparent_max": 33.8
+     "tmax": 29.6,
+     "tmin": 24.8,
+     "uv_max": 9.95,
+     "apparent_max": 34.9
     },
     {
      "date": "2026-12-12",
-     "tmax": 29.8,
-     "tmin": 24.2,
-     "uv_max": 9.95,
-     "apparent_max": 33.5
+     "tmax": 30.2,
+     "tmin": 24.5,
+     "uv_max": 9.4,
+     "apparent_max": 34.1
     },
     {
      "date": "2026-12-13",
-     "tmax": 29.4,
+     "tmax": 29.9,
      "tmin": 24.6,
-     "uv_max": 9.45,
-     "apparent_max": 32.7
+     "uv_max": 9.7,
+     "apparent_max": 32.2
     },
     {
      "date": "2026-12-14",
-     "tmax": 29.7,
-     "tmin": 24.5,
-     "uv_max": 9.9,
-     "apparent_max": 33.0
+     "tmax": 30.3,
+     "tmin": 24.3,
+     "uv_max": 8.55,
+     "apparent_max": 34.6
     },
     {
      "date": "2026-12-15",
-     "tmax": 29.8,
-     "tmin": 24.0,
-     "uv_max": 8.55,
-     "apparent_max": 33.5
+     "tmax": 29.6,
+     "tmin": 25.1,
+     "uv_max": 9.95,
+     "apparent_max": 33.7
     },
     {
      "date": "2026-12-16",
-     "tmax": 30.0,
-     "tmin": 24.6,
-     "uv_max": 6.3,
-     "apparent_max": 35.0
+     "tmax": 30.1,
+     "tmin": 24.3,
+     "uv_max": 4.6,
+     "apparent_max": 34.1
     }
    ]
   },
@@ -2427,64 +2427,64 @@
    "kind": "district",
    "lat": -11.993,
    "lon": -77.054,
-   "temp": 24.5,
-   "apparent": 27.5,
-   "humidity": 82,
+   "temp": 26.1,
+   "apparent": 28.7,
+   "humidity": 76,
    "uv": 0.0,
    "elevation": 91.0,
-   "clim_mean": 18.28,
-   "anomaly": 6.2,
-   "risk_index": 22.0,
-   "risk_level": "bajo",
+   "clim_mean": 20.17,
+   "anomaly": 5.9,
+   "risk_index": 26.4,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.7,
-     "tmin": 23.5,
-     "uv_max": 9.85,
-     "apparent_max": 32.8
+     "tmax": 29.1,
+     "tmin": 23.6,
+     "uv_max": 9.75,
+     "apparent_max": 32.7
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.3,
-     "tmin": 24.7,
-     "uv_max": 9.75,
-     "apparent_max": 32.3
+     "tmax": 28.8,
+     "tmin": 24.9,
+     "uv_max": 9.9,
+     "apparent_max": 34.2
     },
     {
      "date": "2026-12-12",
-     "tmax": 28.8,
-     "tmin": 24.2,
-     "uv_max": 9.9,
-     "apparent_max": 32.5
+     "tmax": 29.9,
+     "tmin": 24.5,
+     "uv_max": 9.15,
+     "apparent_max": 33.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 28.6,
-     "tmin": 24.3,
-     "uv_max": 9.45,
-     "apparent_max": 31.5
+     "tmax": 29.1,
+     "tmin": 24.5,
+     "uv_max": 9.7,
+     "apparent_max": 31.3
     },
     {
      "date": "2026-12-14",
-     "tmax": 29.0,
-     "tmin": 24.3,
-     "uv_max": 9.85,
-     "apparent_max": 32.0
+     "tmax": 29.9,
+     "tmin": 24.1,
+     "uv_max": 8.45,
+     "apparent_max": 33.8
     },
     {
      "date": "2026-12-15",
-     "tmax": 29.2,
-     "tmin": 24.3,
-     "uv_max": 8.45,
-     "apparent_max": 32.5
+     "tmax": 29.1,
+     "tmin": 25.1,
+     "uv_max": 9.85,
+     "apparent_max": 32.9
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.1,
-     "tmin": 24.7,
-     "uv_max": 7.25,
-     "apparent_max": 33.9
+     "tmax": 29.4,
+     "tmin": 24.5,
+     "uv_max": 5.3,
+     "apparent_max": 33.0
     }
    ]
   },
@@ -2494,64 +2494,64 @@
    "kind": "district",
    "lat": -12.169,
    "lon": -77.017,
-   "temp": 23.7,
-   "apparent": 27.4,
-   "humidity": 88,
+   "temp": 25.3,
+   "apparent": 28.3,
+   "humidity": 82,
    "uv": 0.0,
    "elevation": 46.0,
-   "clim_mean": 17.48,
+   "clim_mean": 19.13,
    "anomaly": 6.2,
-   "risk_index": 22.3,
-   "risk_level": "bajo",
+   "risk_index": 25.7,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.2,
-     "tmin": 22.7,
-     "uv_max": 9.7,
-     "apparent_max": 32.9
+     "tmax": 27.8,
+     "tmin": 23.0,
+     "uv_max": 9.6,
+     "apparent_max": 32.3
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.3,
+     "tmax": 28.4,
      "tmin": 24.2,
-     "uv_max": 9.65,
-     "apparent_max": 32.5
+     "uv_max": 9.75,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-12",
-     "tmax": 28.5,
-     "tmin": 23.7,
-     "uv_max": 9.65,
-     "apparent_max": 32.7
+     "tmax": 28.4,
+     "tmin": 24.2,
+     "uv_max": 9.15,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-13",
-     "tmax": 26.9,
-     "tmin": 23.5,
+     "tmax": 27.2,
+     "tmin": 23.7,
      "uv_max": 9.7,
-     "apparent_max": 30.1
+     "apparent_max": 29.8
     },
     {
      "date": "2026-12-14",
-     "tmax": 27.5,
-     "tmin": 23.7,
-     "uv_max": 9.7,
-     "apparent_max": 30.8
+     "tmax": 27.7,
+     "tmin": 23.8,
+     "uv_max": 8.85,
+     "apparent_max": 32.0
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.1,
-     "tmin": 24.1,
-     "uv_max": 8.15,
-     "apparent_max": 31.7
+     "tmax": 28.3,
+     "tmin": 24.2,
+     "uv_max": 9.65,
+     "apparent_max": 32.2
     },
     {
      "date": "2026-12-16",
-     "tmax": 28.5,
-     "tmin": 23.7,
-     "uv_max": 7.25,
-     "apparent_max": 33.4
+     "tmax": 28.7,
+     "tmin": 23.5,
+     "uv_max": 6.55,
+     "apparent_max": 33.0
     }
    ]
   },
@@ -2561,64 +2561,64 @@
    "kind": "district",
    "lat": -12.1,
    "lon": -77.001,
-   "temp": 22.6,
-   "apparent": 26.0,
-   "humidity": 90,
+   "temp": 24.9,
+   "apparent": 27.8,
+   "humidity": 80,
    "uv": 0.0,
    "elevation": 153.0,
-   "clim_mean": 17.09,
-   "anomaly": 5.5,
-   "risk_index": 15.8,
+   "clim_mean": 19.19,
+   "anomaly": 5.7,
+   "risk_index": 23.1,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 28.3,
-     "tmin": 21.8,
-     "uv_max": 9.7,
-     "apparent_max": 32.3
+     "tmax": 27.9,
+     "tmin": 22.1,
+     "uv_max": 9.6,
+     "apparent_max": 31.7
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.0,
-     "tmin": 23.6,
-     "uv_max": 9.65,
-     "apparent_max": 32.2
+     "tmax": 28.8,
+     "tmin": 23.5,
+     "uv_max": 9.75,
+     "apparent_max": 33.6
     },
     {
      "date": "2026-12-12",
-     "tmax": 28.5,
-     "tmin": 22.7,
-     "uv_max": 9.65,
-     "apparent_max": 32.4
+     "tmax": 28.9,
+     "tmin": 23.1,
+     "uv_max": 9.15,
+     "apparent_max": 33.0
     },
     {
      "date": "2026-12-13",
-     "tmax": 27.1,
-     "tmin": 22.7,
+     "tmax": 27.0,
+     "tmin": 23.0,
      "uv_max": 9.7,
-     "apparent_max": 29.9
+     "apparent_max": 29.3
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.0,
-     "tmin": 22.7,
-     "uv_max": 9.7,
-     "apparent_max": 31.2
+     "tmax": 28.8,
+     "tmin": 22.9,
+     "uv_max": 8.85,
+     "apparent_max": 32.8
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.2,
-     "tmin": 23.2,
-     "uv_max": 8.15,
-     "apparent_max": 31.1
+     "tmax": 28.8,
+     "tmin": 23.7,
+     "uv_max": 9.65,
+     "apparent_max": 32.5
     },
     {
      "date": "2026-12-16",
-     "tmax": 28.8,
-     "tmin": 22.9,
-     "uv_max": 7.25,
-     "apparent_max": 33.4
+     "tmax": 29.1,
+     "tmin": 22.6,
+     "uv_max": 6.55,
+     "apparent_max": 33.0
     }
    ]
   },
@@ -2628,64 +2628,64 @@
    "kind": "district",
    "lat": -12.084,
    "lon": -77.036,
-   "temp": 24.2,
-   "apparent": 27.2,
-   "humidity": 84,
+   "temp": 25.8,
+   "apparent": 28.5,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 116.0,
-   "clim_mean": 18.16,
-   "anomaly": 6.0,
-   "risk_index": 20.9,
-   "risk_level": "bajo",
+   "clim_mean": 19.71,
+   "anomaly": 6.1,
+   "risk_index": 26.1,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.6,
-     "tmin": 23.4,
-     "uv_max": 9.7,
-     "apparent_max": 31.5
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 24.5,
-     "uv_max": 9.65,
-     "apparent_max": 31.2
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.65,
-     "apparent_max": 31.3
-    },
-    {
-     "date": "2026-12-13",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.7,
-     "apparent_max": 30.6
-    },
-    {
-     "date": "2026-12-14",
      "tmax": 27.8,
-     "tmin": 24.0,
-     "uv_max": 9.7,
-     "apparent_max": 30.9
-    },
-    {
-     "date": "2026-12-15",
-     "tmax": 27.9,
-     "tmin": 24.2,
-     "uv_max": 8.15,
+     "tmin": 23.6,
+     "uv_max": 9.6,
      "apparent_max": 31.4
     },
     {
-     "date": "2026-12-16",
-     "tmax": 27.9,
+     "date": "2026-12-11",
+     "tmax": 27.4,
      "tmin": 24.6,
-     "uv_max": 7.25,
-     "apparent_max": 32.6
+     "uv_max": 9.75,
+     "apparent_max": 32.7
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 28.9,
+     "tmin": 24.3,
+     "uv_max": 9.15,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-13",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 9.7,
+     "apparent_max": 30.3
+    },
+    {
+     "date": "2026-12-14",
+     "tmax": 28.6,
+     "tmin": 24.0,
+     "uv_max": 8.85,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-15",
+     "tmax": 28.1,
+     "tmin": 24.9,
+     "uv_max": 9.65,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-16",
+     "tmax": 28.4,
+     "tmin": 24.3,
+     "uv_max": 6.55,
+     "apparent_max": 32.0
     }
    ]
   },
@@ -2695,64 +2695,64 @@
    "kind": "district",
    "lat": -12.029,
    "lon": -77.043,
-   "temp": 24.2,
-   "apparent": 27.2,
-   "humidity": 84,
+   "temp": 25.8,
+   "apparent": 28.5,
+   "humidity": 79,
    "uv": 0.0,
    "elevation": 123.0,
-   "clim_mean": 18.23,
+   "clim_mean": 19.82,
    "anomaly": 6.0,
-   "risk_index": 20.9,
-   "risk_level": "bajo",
+   "risk_index": 26.1,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 27.6,
-     "tmin": 23.4,
-     "uv_max": 9.85,
-     "apparent_max": 31.5
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 27.1,
-     "tmin": 24.5,
-     "uv_max": 9.75,
-     "apparent_max": 31.2
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.9,
-     "apparent_max": 31.3
-    },
-    {
-     "date": "2026-12-13",
-     "tmax": 27.6,
-     "tmin": 24.0,
-     "uv_max": 9.45,
-     "apparent_max": 30.6
-    },
-    {
-     "date": "2026-12-14",
      "tmax": 27.8,
-     "tmin": 24.0,
-     "uv_max": 9.85,
-     "apparent_max": 30.9
-    },
-    {
-     "date": "2026-12-15",
-     "tmax": 27.9,
-     "tmin": 24.2,
-     "uv_max": 8.45,
+     "tmin": 23.6,
+     "uv_max": 9.75,
      "apparent_max": 31.4
     },
     {
-     "date": "2026-12-16",
-     "tmax": 27.9,
+     "date": "2026-12-11",
+     "tmax": 27.4,
      "tmin": 24.6,
-     "uv_max": 7.25,
-     "apparent_max": 32.6
+     "uv_max": 9.9,
+     "apparent_max": 32.7
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 28.9,
+     "tmin": 24.3,
+     "uv_max": 9.15,
+     "apparent_max": 32.3
+    },
+    {
+     "date": "2026-12-13",
+     "tmax": 27.9,
+     "tmin": 24.2,
+     "uv_max": 9.7,
+     "apparent_max": 30.3
+    },
+    {
+     "date": "2026-12-14",
+     "tmax": 28.6,
+     "tmin": 24.0,
+     "uv_max": 8.45,
+     "apparent_max": 32.8
+    },
+    {
+     "date": "2026-12-15",
+     "tmax": 28.1,
+     "tmin": 24.9,
+     "uv_max": 9.85,
+     "apparent_max": 31.9
+    },
+    {
+     "date": "2026-12-16",
+     "tmax": 28.4,
+     "tmin": 24.3,
+     "uv_max": 5.3,
+     "apparent_max": 32.0
     }
    ]
   },
@@ -2762,64 +2762,64 @@
    "kind": "district",
    "lat": -11.855,
    "lon": -77.033,
-   "temp": 23.5,
-   "apparent": 26.7,
-   "humidity": 83,
+   "temp": 25.2,
+   "apparent": 27.9,
+   "humidity": 78,
    "uv": 0.0,
    "elevation": 236.0,
-   "clim_mean": 17.41,
-   "anomaly": 6.1,
-   "risk_index": 18.5,
+   "clim_mean": 19.6,
+   "anomaly": 5.6,
+   "risk_index": 23.3,
    "risk_level": "bajo",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.0,
-     "tmin": 22.6,
-     "uv_max": 9.9,
+     "tmax": 29.3,
+     "tmin": 22.8,
+     "uv_max": 9.85,
      "apparent_max": 33.8
     },
     {
      "date": "2026-12-11",
-     "tmax": 28.9,
-     "tmin": 23.7,
-     "uv_max": 9.85,
-     "apparent_max": 33.2
+     "tmax": 28.5,
+     "tmin": 23.8,
+     "uv_max": 9.95,
+     "apparent_max": 33.9
     },
     {
      "date": "2026-12-12",
      "tmax": 28.9,
-     "tmin": 23.3,
-     "uv_max": 9.95,
-     "apparent_max": 32.7
+     "tmin": 23.4,
+     "uv_max": 9.4,
+     "apparent_max": 33.2
     },
     {
      "date": "2026-12-13",
-     "tmax": 28.3,
-     "tmin": 23.4,
-     "uv_max": 9.45,
-     "apparent_max": 32.2
+     "tmax": 29.0,
+     "tmin": 23.8,
+     "uv_max": 9.7,
+     "apparent_max": 31.5
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.9,
-     "tmin": 23.4,
-     "uv_max": 9.9,
-     "apparent_max": 32.4
+     "tmax": 29.1,
+     "tmin": 23.5,
+     "uv_max": 8.55,
+     "apparent_max": 33.5
     },
     {
      "date": "2026-12-15",
-     "tmax": 28.9,
-     "tmin": 22.6,
-     "uv_max": 8.55,
-     "apparent_max": 32.9
+     "tmax": 28.6,
+     "tmin": 24.0,
+     "uv_max": 9.95,
+     "apparent_max": 33.1
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.3,
-     "tmin": 23.4,
-     "uv_max": 6.3,
-     "apparent_max": 34.1
+     "tmax": 29.4,
+     "tmin": 23.2,
+     "uv_max": 4.6,
+     "apparent_max": 33.4
     }
    ]
   },
@@ -2829,64 +2829,64 @@
    "kind": "district",
    "lat": -12.231,
    "lon": -76.859,
-   "temp": 23.9,
-   "apparent": 27.7,
-   "humidity": 85,
+   "temp": 26.1,
+   "apparent": 28.7,
+   "humidity": 76,
    "uv": 0.0,
    "elevation": 68.0,
-   "clim_mean": 17.64,
-   "anomaly": 6.3,
-   "risk_index": 23.3,
-   "risk_level": "bajo",
+   "clim_mean": 19.34,
+   "anomaly": 6.8,
+   "risk_index": 26.4,
+   "risk_level": "moderado",
    "forecast": [
     {
      "date": "2026-12-10",
-     "tmax": 29.5,
-     "tmin": 22.4,
-     "uv_max": 9.65,
-     "apparent_max": 34.8
-    },
-    {
-     "date": "2026-12-11",
-     "tmax": 29.3,
-     "tmin": 24.4,
-     "uv_max": 9.5,
-     "apparent_max": 33.4
-    },
-    {
-     "date": "2026-12-12",
-     "tmax": 29.3,
-     "tmin": 23.1,
-     "uv_max": 9.7,
+     "tmax": 28.9,
+     "tmin": 23.3,
+     "uv_max": 9.15,
      "apparent_max": 33.3
     },
     {
+     "date": "2026-12-11",
+     "tmax": 28.7,
+     "tmin": 24.4,
+     "uv_max": 9.7,
+     "apparent_max": 33.8
+    },
+    {
+     "date": "2026-12-12",
+     "tmax": 29.2,
+     "tmin": 24.4,
+     "uv_max": 9.35,
+     "apparent_max": 34.1
+    },
+    {
      "date": "2026-12-13",
-     "tmax": 28.1,
-     "tmin": 24.2,
-     "uv_max": 9.55,
-     "apparent_max": 30.9
+     "tmax": 28.7,
+     "tmin": 24.3,
+     "uv_max": 9.7,
+     "apparent_max": 31.0
     },
     {
      "date": "2026-12-14",
-     "tmax": 28.6,
-     "tmin": 24.0,
-     "uv_max": 9.65,
-     "apparent_max": 31.1
+     "tmax": 28.9,
+     "tmin": 24.2,
+     "uv_max": 8.95,
+     "apparent_max": 32.3
     },
     {
      "date": "2026-12-15",
-     "tmax": 29.2,
-     "tmin": 24.0,
-     "uv_max": 8.25,
-     "apparent_max": 32.2
+     "tmax": 29.0,
+     "tmin": 23.9,
+     "uv_max": 9.6,
+     "apparent_max": 32.1
     },
     {
      "date": "2026-12-16",
-     "tmax": 29.7,
-     "tmin": 23.5,
-     "uv_max": 7.75,
-     "apparent_max": 34.6
+     "tmax": 29.4,
+     "tmin": 23.4,
+     "uv_max": 6.95,
+     "apparent_max": 33.7
     }
    ]
   }
